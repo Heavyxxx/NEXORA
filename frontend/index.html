@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" href="/favicon.ico?v=2" sizes="48x48" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg?v=2" />
+    <link rel="apple-touch-icon" href="/apple-touch-icon.png?v=2" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+    <meta name="description" content="NEXORA: limpia tus datos en segundos. CSV, Excel, JSON, Parquet, PDF y más." />
+    <meta name="theme-color" content="#5B3474" />
+    <script>
+      document.documentElement.dataset.theme =
+        (function () {
+          var saved = localStorage.getItem("nexora.theme");
+          if (saved) return /^(berenjena|uva|noche)$/.test(saved) ? "berenjena" : "lila";
+          return matchMedia("(prefers-color-scheme: dark)").matches ? "berenjena" : "lila";
+        })();
+    </script>
+    <title>NEXORA · Limpiador de datos</title>
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>

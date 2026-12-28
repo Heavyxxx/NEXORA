@@ -1,0 +1,607 @@
+Reporte de clientes;;;;;;;;
+Exportado desde el sistema de ventas;;;;;;;;
+;;;;;;;;
+ID Cliente;Nombre Completo;Ciudad;Edad;Ingreso Mensual;Fecha de Alta;Correo;Teléfono;Activo
+00001;Jorge Núñez;Guadalajara;22;$35,523.74;2023-04-02; JORGE.NUNEZ1@Correo.com;5542301241;si
+00002;Ana Pérez;Querétaro;22;73961;2022-03-18;ana.perez2@correo.com;5534256684;1
+00003;Ana Pérez;querétaro;68;42348;23/03/2020;ana.perez3@correo.com;(55) 8049-0681;no
+00004;Lucía Torres;Guadalajara;28;$82,037.49;19-9-2025; LUCIA.TORRES4@Correo.com;(55) 8977-4974;si
+00005;Luis Gómez;Ciudad de México;38;71110;22-7-2024;luis.gomez5@correo.com;5557709585;No
+00006;Carlos Ruiz;Puebla;50;49,856.31;28-7-2025;carlos.ruiz6@correo.com;55 5815 3450;SI
+00007;Carlos Ruiz;Ciudad de México;56;18363;11/10/2023;carlos.ruiz7@correo.com;55 9289 1895;0
+00008;Diego Vega;puebla;32;$53,856.73;2019-10-05; DIEGO.VEGA8@Correo.com;5519437596;no
+00009;Diego Vega;Ciudad de  México ;48;18241;16/05/2024;;5558553593;no
+00010;Sofía Díaz;Querétaro;29;49242;20/04/2024;sofia.diaz10@correo.com;5540432459;Sí
+00011;Diego Vega; Monterrey;41;84067;04/04/2019; DIEGO.VEGA11@Correo.com;(55) 3743-0528;Sí
+00012;Luis Gómez;Ciudad de México;69;MXN 76,343;2025-11-11;luis.gomez12@correo.com;55 6387 3226;SI
+00010;Sofía Díaz;Querétaro;29;49242;20/04/2024;sofia.diaz10@correo.com;5540432459;Sí
+00014;María López;Querétaro;49;49,795.48;2019-01-26;maria.lopez14@correo.com;(55) 2868-9916;No
+00015;Carlos Ruiz;Querétaro;53;77981;19 nov 2022;carlos.ruiz15@correo.com;55 3037 9134;SI
+00016;María López;GUADALAJARA ;65;MXN 60,222;2025-02-18;maria.lopez16@correo.com;5515663839;si
+00017;Carlos Ruiz;Monterrey;53;26317;27 abr 2023;carlos.ruiz17@correo.com;(55) 6266-2255;0
+00018;Luis Gómez;Guadalajara;60;MXN 75,861;4 dic 2020; LUIS.GOMEZ18@Correo.com;5599635023;0
+00019;Jorge Núñez;Ciudad de México;20;MXN 61,846;20-9-2021;jorge.nunez19@correo.com;5525146464;no
+00020;María López;Monterrey;46;MXN 80,788;17 sep 2020;maria.lopez20@correo.com;5547455108;si
+00003;Ana Pérez;querétaro;68;42348;23/03/2020;ana.perez3@correo.com;(55) 8049-0681;no
+00022;Luis Gómez;Querétaro;23;MXN 7,901;2021-10-05;luis.gomez22@correo.com;5524690326;no
+00023;Carlos Ruiz;Monterrey;62;8417;01/01/2019;carlos.ruiz23@correo.com;5570002780;x
+00024;Sofía Díaz;Guadalajara;40;63,849.85;02/06/2022;sofia.diaz24@correo.com;(55) 4430-5229;0
+00025;Sofía Díaz;querétaro;21;41774;18-6-2021;sofia.diaz@@correo;(55) 3924-1460;si
+00026;Carlos Ruiz;Guadalajara;19;$18,221.48;10-1-2022;carlos.ruiz26@correo.com;55 8859 5657;0
+00027;Diego Vega;GUADALAJARA ;60;MXN 62,771;26/12/2024;diego.vega27@correo.com;5586300026;No
+00023;Carlos Ruiz;Monterrey;62;8417;01/01/2019;carlos.ruiz23@correo.com;5570002780;x
+00029;Luis Gómez;Puebla;;MXN 60,092;2021-01-15;luis.gomez29@correo.com;5581833303;x
+00030;  Sofía Díaz ;Guadalajara;32;MXN 42,907;22-8-2019;sofia.diaz30@correo.com;5596270186;SI
+00031;Sofía Díaz;Querétaro;19;$82,855.70;22 abr 2024; SOFIA.DIAZ31@Correo.com;(55) 4832-5005;No
+00032;Diego Vega;ciudad de méxico;51;27,955.26;2020-02-19;diego.vega32@correo.com;(55) 4513-9404;no
+00033;CARLOS RUIZ;Puebla;50;MXN 81,097;24/05/2022; CARLOS.RUIZ33@Correo.com;5552423277;1
+00034;Carlos Ruiz;Ciudad de México;37;$37,432.56;25-7-2021;carlos.ruiz34@correo.com;55 1692 7985;No
+00035;Jorge Núñez;Guadalajara;69;MXN 70,333;2023-09-07;jorge.nunez35@correo.com;(55) 6514-8187;no
+00036;María López;Guadalajara;40;64622;8-11-2022; MARIA.LOPEZ36@Correo.com;5562931147;No
+00037;CARLOS RUIZ;Puebla;67;$22,007.75;2020-06-18; CARLOS.RUIZ37@Correo.com;55 4467 6165;0
+00038;Carlos Ruiz;puebla;50;16,818.16;8 may 2019; CARLOS.RUIZ38@Correo.com;(55) 6796-0138;Sí
+00039;Diego Vega;Querétaro;23;MXN 71,396;2022-04-26;diego.vega39@correo.com;55 8011 0724;x
+00040;Ana Pérez;guadalajara;60;MXN 55,865;2024-02-04; ANA.PEREZ40@Correo.com;5588234302;Sí
+00041;  Diego Vega ;Monterrey;60;48,049.66;23-7-2019;diego.vega@@correo;(55) 9686-1466;No
+00042;Carlos Ruiz;PUEBLA;64;22450;03/09/2024; CARLOS.RUIZ42@Correo.com;5551837778;no
+00043;María López;Guadalajara;61 años;37,689.88;5 oct 2019;maria.lopez43@correo.com;(55) 3471-0131;1
+00044;  María López ; Monterrey;52;MXN 58,826;11 jun 2025;maria.lopez44@correo.com;(55) 2050-1465;0
+00045;Carlos Ruiz;Puebla;38;MXN 10,842;18 jun 2020;carlos.ruiz45@correo.com;5573690921;0
+00005;Luis Gómez;Ciudad de México;38;71110;22-7-2024;luis.gomez5@correo.com;5557709585;No
+00047;Ana Pérez;monterrey;57;$81,699.79;23-12-2021; ANA.PEREZ47@Correo.com;55 8993 5804;No
+00048;Diego Vega;Puebla;46;$45,730.17;10/12/2025;diego.vega48@correo.com;(55) 5288-9111;si
+00049;María López;Guadalajara;60 años;MXN 19,534;2019-02-09;maria.lopez49@correo.com;55 7690 4217;SI
+00050;Carlos Ruiz;Querétaro;61;29926;12-5-2023;carlos.ruiz50@correo.com;5568974969;no
+00051;Jorge Núñez;Ciudad de México;34;MXN 70,059;1 feb 2019;jorge.nunez51@correo.com;5560180826;Sí
+00052;Carlos Ruiz;Ciudad de México;30;$67,666.55;20-11-2019;carlos.ruiz@@correo;5528974291;No
+00053;  Lucía Torres ;Monterey;23;$49,747.50;26 feb 2022;lucia.torres53@correo.com;55 9578 9548;SI
+00054;Sofía Díaz;Monterrey;22;MXN 34,860;21/06/2019; SOFIA.DIAZ54@Correo.com;5537335744;si
+00055;Jorge Núñez;Puebla;27 años;MXN 69,905;20-10-2019;jorge.nunez55@correo.com;(55) 2958-0598;si
+00056;Carlos Ruiz;monterrey;49;$56,636.68;23/10/2024;carlos.ruiz56@correo.com;55 3980 6413;x
+00057;Lucía Torres;querétaro;26;70,620.68;2019-09-27;lucia.torres57@correo.com;(55) 2580-1589;no
+00058;  Carlos Ruiz ;Puebla;42;MXN 8,823;15 abr 2022;carlos.ruiz58@correo.com;5563733040;1
+00059;Diego Vega;Querétaro;N/A;$64,211.46;13/09/2019;diego.vega59@correo.com;55 9242 6297;SI
+00060;María López;Guadalajra;58;76930;5-8-2025;maria.lopez60@correo.com;5574438948;No
+00012;Luis Gómez;Ciudad de México;69;MXN 76,343;2025-11-11;luis.gomez12@correo.com;55 6387 3226;SI
+00062;Sofía Díaz;Monterrey;29;$66,924.73;28 jun 2024;sofia.diaz62@correo.com;(55) 2404-0355;0
+00063;Lucía Torres;Monterrey;42;$24,943.69;9-9-2021;lucia.torres63@correo.com;55 8863 4183;Sí
+00064;Lucía Torres;Puebla;22;$57,942.46;19-1-2019; LUCIA.TORRES64@Correo.com;55 5793 6069;SI
+00065;Diego Vega;guadalajara;64;56780;2022-05-01;diego.vega65@correo.com;55 5702 0859;x
+00066;Ana Pérez;Ciudad de México;44;$78,115.87;18/10/2019;ana.perez66@correo.com;55 7955 9423;0
+00067;Sofía Díaz;Ciudad de México;22;$44,278.17;24 jul 2022;sofia.diaz67@correo.com;5570731809;No
+00068;Sofía Díaz;Ciudad de  México ;62;27,693.11;01/09/2019; SOFIA.DIAZ68@Correo.com;5537216185;0
+00069;  Diego Vega ;Puebla;;63521;2025-04-13;diego.vega69@correo.com;5529407201;si
+00070;  María López ;CIUDAD DE MEXICO;63;$12,290.56;25-10-2019;maria.lopez70@correo.com;55 8165 8059;0
+00071;Luis Gómez;ciudad de méxico;67;$14,790.41;7-11-2025; LUIS.GOMEZ71@Correo.com;5545052250;Sí
+00072;Jorge Núñez;Querétaro;37;MXN 39,208;12 feb 2023;jorge.nunez72@correo.com;5585980310;no
+00029;Luis Gómez;Puebla;;MXN 60,092;2021-01-15;luis.gomez29@correo.com;5581833303;x
+00074;Ana Pérez;Ciudad de México;25;MXN 21,392;27-6-2023;ana.perez74@correo.com;5548081562;SI
+00075;Luis Gómez;Puebla;63;$32,478.25;2022-07-24; LUIS.GOMEZ75@Correo.com;(55) 1337-8801;SI
+00076;Carlos Ruiz;puebla;41;MXN 74,704;24-9-2024;carlos.ruiz76@correo.com;55 4452 2530;No
+00077;María López;Guadalajara;65;19552;2020-05-24;maria.lopez77@correo.com;5523641620;no
+00078;  Carlos Ruiz ;Ciudad de México;25;$43,185.48;23/07/2022;carlos.ruiz78@correo.com;(55) 4975-7072;no
+00079;Carlos Ruiz;Puebla;56;24,828.04;2024-03-21; CARLOS.RUIZ79@Correo.com;55 4487 0850;No
+00080;María López;Monterrey;49;38,928.88;2024-06-25; MARIA.LOPEZ80@Correo.com;5524278084;No
+00081;Diego Vega;querétaro;-999;MXN 39,007;6 nov 2020;diego.vega81@correo.com;55 2642 7528;Sí
+00082;Ana Pérez;Ciudad de  México ;59;27,682.28;13/12/2021; ANA.PEREZ82@Correo.com;5532083292;No
+00083;Carlos Ruiz;Guadalajara;59;39236;21/09/2025; CARLOS.RUIZ83@Correo.com;(55) 4093-1003;0
+00084;Sofía Díaz;Monterey;39;56709;28 may 2020;sofia.diaz84@correo.com;(55) 8577-7892;1
+00002;Ana Pérez;Querétaro;22;73961;2022-03-18;ana.perez2@correo.com;5534256684;1
+00086;Luis Gómez;monterrey;56;67552;7 mar 2025;luis.gomez86@correo.com;5591653655;no
+00087;Luis Gómez;Puebla;26;25,265.71;2022-08-18; LUIS.GOMEZ87@Correo.com;55 2938 3836;Sí
+00088;Diego Vega;Monterrey;42;59,723.82;2024-06-21;diego.vega88@correo.com;5554353024;SI
+00089;María López; Monterrey;42;50,221.79;11 jul 2021; MARIA.LOPEZ89@Correo.com;(55) 4880-8820;1
+00090;Jorge Núñez;Guadalajara;69;62,628.12;2023-11-03; JORGE.NUNEZ90@Correo.com;55 6449 6309;si
+;;;;;;;;
+00091;Diego Vega;Querétaro;22;54,715.73;2024-11-23;;55 7145 5523;SI
+00092;Luis Gómez;Ciudad de México;27;27124;2-7-2020;luis.gomez92@correo.com;55 9613 6221;Sí
+00093;Lucía Torres;Querétaro;44;37,197.14;2022-07-18;lucia.torres93@correo.com;5538491325;Sí
+00094;Luis Gómez;Guadalajara;27;MXN 51,381;2024-12-06; LUIS.GOMEZ94@Correo.com;55 2943 4667;x
+00095;Sofía Díaz;Ciudad de México;19 años;31,262.88;2025-08-20; SOFIA.DIAZ95@Correo.com;55 8717 0258;SI
+00096;María López;Puebla;68;68201;2-5-2021;maria.lopez96@correo.com;5512080452;0
+00097;Lucía Torres;Puebla;33;7131;2021-07-06; LUCIA.TORRES97@Correo.com;5586760223;x
+00098;Diego Vega;puebla;38;43,295.19;2021-10-25; DIEGO.VEGA98@Correo.com;55 2177 1026;No
+00099;Sofía Díaz;Querétaro;51;22,000.49;10-12-2025;sofia.diaz99@correo.com;55 6402 1466;x
+00100;  Diego Vega ;ciudad de méxico;41;14,338.61;16/10/2025; DIEGO.VEGA100@Correo.com;(55) 4755-7407;x
+00101;María López;Monterrey;40;$13,525.20;12 sep 2019; MARIA.LOPEZ101@Correo.com;55 1861 4876;si
+00102;Luis Gómez;Querétaro;47;25,340.03;9-1-2020;luis.gomez102@correo.com;5513729374;x
+00103;Ana Pérez;Guadalajara;38;MXN 57,896;9 jun 2021;ana.perez103@correo.com;5560955232;Sí
+00104;Ana Pérez;Guadalajara;33;36,101.44;4 ago 2025;ana.perez104@correo.com;(55) 7071-1220;si
+00105;Carlos Ruiz;Ciudad de  México ;54;MXN 18,653;2022-04-05; CARLOS.RUIZ105@Correo.com;(55) 4980-2408;si
+00106;Luis Gómez;Guadalajara;22;MXN 79,168;4-5-2025;luis.gomez106@correo.com;(55) 6799-0042;si
+00107;  María López ;Ciudad de México;37;41485;2023-03-15;maria.lopez107@correo.com;(55) 5833-1697;0
+00108;María López;Guadalajara;33;$13,182.80;16-12-2023;maria.lopez108@correo.com;55 9219 9408;no
+00109;Lucía Torres;Ciudad de México;41;MXN 74,431;14 ene 2019;lucia.torres109@correo.com;5545736751;1
+00110;Ana Pérez;Monterrey;47;34,824.02;25 jun 2025;ana.perez110@correo.com;(55) 1821-5199;x
+00110;Ana Pérez;Monterrey;47;34,824.02;25 jun 2025;ana.perez110@correo.com;(55) 1821-5199;x
+00112;Ana Pérez;Guadalajara;33;$31,329.21;23/02/2019;;55 9547 4840;x
+00113;María López;Ciudad de  México ;50;$15,583.12;18/03/2022;maria.lopez113@correo.com;(55) 8688-5474;Sí
+00114;Lucía Torres;Querétaro;;33,406.79;23 jun 2025;lucia.torres114@correo.com;(55) 5303-4187;SI
+00115;Carlos Ruiz;Puebla;19;MXN 12,403;2020-09-22;carlos.ruiz115@correo.com;(55) 6329-1368;Sí
+00116;Sofía Díaz;Queretaro;58;8,066.04;4-5-2019; SOFIA.DIAZ116@Correo.com;5526157299;no
+00117;María López;puebla;37;$28,380.74;10 sep 2024;maria.lopez117@correo.com;55 3974 4803;1
+00118;Diego Vega;Puebla;20;MXN 46,971;1-7-2023;diego.vega118@correo.com;(55) 4201-6493;no
+00119;Ana Pérez;ciudad de méxico;57;MXN 11,837;2025-08-12;ana.perez119@correo.com;(55) 3073-9539;No
+00120;Luis Gómez;puebla;430;$66,722.84;19/07/2022; LUIS.GOMEZ120@Correo.com;55 4748 8161;x
+00121;Jorge Núñez;Monterrey;52;MXN 32,116;10/08/2022;jorge.nunez121@correo.com;(55) 2946-0311;si
+00122;Carlos Ruiz;Monterey;-999;45792;14 oct 2023; CARLOS.RUIZ122@Correo.com;55 1546 4262;Sí
+00123;Luis Gómez;Puebla;44;19,029.19;13 ago 2022;luis.gomez123@correo.com;(55) 8883-9856;si
+00124;Luis Gómez;Monterrey;26;MXN 33,782;17-3-2024;luis.gomez124@correo.com;(55) 3524-7451;si
+00125;Ana Pérez;puebla;38;MXN 78,529;2025-02-19;no tiene;55 7682 1815;SI
+00126;Luis Gómez;GUADALAJARA ;;MXN 47,755;2023-07-26;;5553328428;SI
+00127;Luis Gómez; Monterrey;N/A;$52,447.65;20/01/2022;luis.gomez127@correo.com;55 3139 4586;x
+00128;Diego Vega;Ciudad de  México ;62;MXN 31,114;03/04/2019;diego.vega128@correo.com;5535038690;1
+00129;Lucía Torres;Monterrey;23;78,213.56;15-4-2022; LUCIA.TORRES129@Correo.com;(55) 1468-6323;SI
+00130;Carlos Ruiz;Monterrey;69;72,232.59;12/06/2020;carlos.ruiz130@correo.com;55 9446 9086;No
+00131;María López;Monterrey;47;26,207.55;2020-02-22;maria.lopez131@correo.com;5561649349;no
+00132;María López;Guadalajara;61;78280;23-2-2020;maria.lopez132@correo.com;55 2692 9227;x
+00133;María López;Monterey;62;$76,961.63;23 dic 2024;maria.lopez133@correo.com;(55) 6375-7765;no
+00134;Carlos Ruiz;Ciudad de México;57;MXN 30,640;18-1-2024;carlos.ruiz134@correo.com;55 3411 5113;no
+00135;Jorge Núñez;Cd. de México;21;61,288.34;2-2-2024;jorge.nunez135@correo.com;55 5639 4133;0
+00136;CARLOS RUIZ;Monterrey;41;MXN 79,556;22/01/2023; CARLOS.RUIZ136@Correo.com;(55) 2713-2173;no
+00137;Carlos Ruiz;Queretaro;29;22710;22 mar 2020;carlos.ruiz137@correo.com;5542441980;1
+00138;María López;Querétaro;40;40,121.55;5 nov 2024; MARIA.LOPEZ138@Correo.com;55 2536 5010;No
+00139;Sofía Díaz;Guadalajra;47;41716;2021-03-18;sofia.diaz@@correo;55 2127 0502;no
+00140;Lucía Torres;PUEBLA;19;29306;03/04/2024;lucia.torres@@correo;(55) 2947-9991;SI
+00141;Sofía Díaz;Querétaro;30;24,957.62;27-6-2023;sofia.diaz141@correo.com;55 2439 2980;0
+00142;Diego Vega;Puebla;29;55,866.54;06/04/2024; DIEGO.VEGA142@Correo.com;5563873066;x
+00143;Ana Pérez;Ciudad de México;69;$12,615.55;14-12-2023;ana.perez143@correo.com;5599402987;no
+;;;;;;;;
+00144;Jorge Núñez;Queretaro;53;82,761.07;2022-10-20;jorge.nunez144@correo.com;55 5449 8784;0
+00145;María López;Monterrey;52;MXN 21,730;5-2-2024;maria.lopez145@correo.com;(55) 6588-5160;0
+00146;Carlos Ruiz;Querétaro;33;14407;8 ago 2024;carlos.ruiz146@correo.com;55 2516 8992;si
+00147;Diego Vega;Guadalajara;54;$80,950.98;13/11/2022;diego.vega147@correo.com;5522497670;0
+00148;Ana Pérez;Querétaro;48;$40,226.08;2023-04-19;ana.perez148@correo.com;(55) 3254-9259;Sí
+00149;Jorge Núñez;Querétaro;41;$54,095.98;2021-09-11;jorge.nunez149@correo.com;(55) 4254-1055;Sí
+00150;Luis Gómez;Ciudad de México;23;50231;22 nov 2025;luis.gomez150@correo.com;55 4358 9747;no
+00095;Sofía Díaz;Ciudad de México;19 años;31,262.88;2025-08-20; SOFIA.DIAZ95@Correo.com;55 8717 0258;SI
+00152;  Diego Vega ;Querétaro;21;MXN 21,218;6 ago 2025; DIEGO.VEGA152@Correo.com;55 9198 6304;1
+00153;  María López ;Querétaro;32;MXN 43,485;2022-06-11; MARIA.LOPEZ153@Correo.com;5554799118;x
+00154;María López;Guadalajra;23;51,378.95;2024-01-18;maria.lopez154@correo.com;55 9497 3487;no
+00155;María López;Ciudad de México;67;73,549.85;23 sep 2021; MARIA.LOPEZ155@Correo.com;55 5526 0408;x
+00156;Carlos Ruiz;monterrey;19;MXN 38,589;2023-05-06;carlos.ruiz156@correo.com;(55) 5140-5687;1
+00157;Luis Gómez;querétaro;48;$40,405.04;11/08/2025; LUIS.GOMEZ157@Correo.com;5583347959;No
+00158;Lucía Torres;PUEBLA;51;64,243.37;2023-01-03;lucia.torres158@correo.com;5528342920;Sí
+00159;Carlos Ruiz;Monterrey;sin dato;59959;28 ene 2020;carlos.ruiz159@correo.com;(55) 9224-7534;0
+00160;Ana Pérez;Ciudad de México;55;39381;01/02/2020;ana.perez160@correo.com;(55) 2206-1879;SI
+00161;Jorge Núñez;Guadalajara;35;9467;23 sep 2024;jorge.nunez161@correo.com;55 8023 9133;Sí
+00162;Jorge Núñez;Guadalajara;33;80,082.13;18/01/2019;jorge.nunez162@correo.com;55 4477 7568;SI
+00163;MARÍA LÓPEZ;Queretaro;47;56618;15/07/2025; MARIA.LOPEZ163@Correo.com;5513553059;0
+00164;Carlos Ruiz;Querétaro;43;24478;23 may 2019;carlos.ruiz164@correo.com;(55) 3727-3749;no
+00165;María López;Puebla;68;71181;1 jun 2019;maria.lopez165@correo.com;55 9190 7102;Sí
+00166;Jorge Núñez;Ciudad de México;47;84596;2024-01-26;jorge.nunez166@correo.com;5511265088;1
+00167;Lucía Torres;Ciudad de México;60;$75,792.20;2023-04-07;lucia.torres167@correo.com;5589883678;Sí
+00168;Luis Gómez;Ciudad de  México ;430;24,465.16;2024-12-18;luis.gomez168@correo.com;5576607764;No
+00169;María López;ciudad de méxico;21;68582;2021-01-11;maria.lopez169@correo.com;55 4786 7710;no
+00170;Lucía Torres;Puebla;43;$69,692.81;17-10-2020;lucia.torres170@correo.com;5560595811;si
+00171;Ana Pérez;Puebla;39;MXN 59,105;16 ene 2023;ana.perez171@correo.com;(55) 8330-7030;0
+00172;Sofía Díaz;Querétaro;39;58811;28-8-2021;sofia.diaz172@correo.com;5586598792;1
+00173;Jorge Núñez;Guadalajara;28;$56,961.02;12 jul 2021;jorge.nunez173@correo.com;(55) 4375-3316;no
+00174;Lucía Torres;Monterrey;63;63,992.96;2025-09-05;lucia.torres174@correo.com;55 7560 2438;1
+00175;Carlos Ruiz;Ciudad de México;22;49483;9 abr 2021;carlos.ruiz175@correo.com;5576221856;no
+00176;  Ana Pérez ;Puebla;21;38818;13/04/2021;ana.perez176@correo.com;(55) 8787-5008;No
+00177;Diego Vega;Puebla;45;$66,048.85;19 oct 2019; DIEGO.VEGA177@Correo.com;(55) 6853-5078;si
+00178;Ana Pérez;Guadalajara;44;29931;25 jul 2025;ana.perez178@correo.com;55 2035 3130;si
+00179;Diego Vega;Ciudad de México;31;MXN 11,273;5 oct 2025;diego.vega179@correo.com;(55) 2953-1967;Sí
+00180;Sofía Díaz;Ciudad de México;35;MXN 37,793;10-1-2024;sofia.diaz180@correo.com;55 6853 2886;Sí
+00181;Diego Vega;Puebla;28;$22,620.75;2024-06-01; DIEGO.VEGA181@Correo.com;5553426679;no
+00182;Diego Vega;Puebla;47;$21,050.52;2019-03-28;diego.vega182@correo.com;55 1190 4685;x
+00183;Sofía Díaz;Guadalajara;29;$23,138.79;2022-02-07;sofia.diaz183@correo.com;(55) 9843-3414;0
+00184;MARÍA LÓPEZ;Ciudad de  México ;37;69,182.00;11/05/2021;maria.lopez184@correo.com;5599306144;0
+00185;Luis Gómez;Guadalajara;65;$38,307.15;04/06/2025;luis.gomez185@correo.com;5580643552;x
+00186;Carlos Ruiz;PUEBLA;57;MXN 22,703;19-4-2021;carlos.ruiz186@correo.com;5523511244;no
+00187;  Diego Vega ;PUEBLA;30;MXN 70,103;2019-12-18;diego.vega187@correo.com;5571927637;si
+00188;Lucía Torres;Querétaro;23;19,782.98;2024-02-11;lucia.torres188@correo.com;(55) 7445-7676;No
+00189;Luis Gómez;Monterrey;29;26,985.71;18/07/2021;luis.gomez189@correo.com;55 8177 8911;si
+00190;Carlos Ruiz;guadalajara;28;$40,072.22;2021-10-04;carlos.ruiz190@correo.com;5541395927;Sí
+00191;Jorge Núñez;CIUDAD DE MEXICO;38;43,019.61;14 jun 2019;jorge.nunez191@correo.com;5542861599;SI
+00192;Carlos Ruiz;Guadalajara;62;MXN 84,789;17-8-2019;carlos.ruiz192@correo.com;5595414717;1
+00193;Jorge Núñez;querétaro;62;27226;15/12/2019; JORGE.NUNEZ193@Correo.com;55 9586 7432;si
+00194;Sofía Díaz;GUADALAJARA ;48;$51,850.30;26 nov 2022;sofia.diaz194@correo.com;(55) 5598-9587;1
+00195;Lucía Torres;Monterey;;MXN 44,080;15/05/2023; LUCIA.TORRES195@Correo.com;(55) 2115-3401;Sí
+00196;Sofía Díaz;Guadalajara;47;25,854.98;2 nov 2024;sofia.diaz196@correo.com;5554649025;0
+00197;Carlos Ruiz;Guadalajara;N/A;26178;2024-06-22;carlos.ruiz197@correo.com;55 7897 0050;no
+00198;Jorge Núñez;PUEBLA;42;$60,532.49;16-8-2024;jorge.nunez198@correo.com;55 1764 7663;no
+00199;Diego Vega;Ciudad de México;49;76,530.36;2020-10-19; DIEGO.VEGA199@Correo.com;55 8913 0951;No
+00200;Lucía Torres;Querétaro;60;MXN 56,876;23-6-2024; LUCIA.TORRES200@Correo.com;(55) 8719-7079;1
+00201;Ana Pérez;Guadalajara;52;11173;23/06/2022; ANA.PEREZ201@Correo.com;5573717715;0
+00202;Lucía Torres;Monterrey;49;MXN 77,885;21/07/2023; LUCIA.TORRES202@Correo.com;55 4743 3857;0
+00203;Jorge Núñez;Puebla;37;$42,073.29;27-9-2019; JORGE.NUNEZ203@Correo.com;(55) 5829-1866;si
+00204;Lucía Torres;Ciudad de México;29;$56,444.94;13-7-2025; LUCIA.TORRES204@Correo.com;(55) 5520-8999;SI
+00205;Sofía Díaz;GUADALAJARA ;23;7,242.41;13/07/2023;sofia.diaz205@correo.com;5527778292;No
+00206;  Ana Pérez ;Puebla;27;36978;25-2-2024;ana.perez206@correo.com;(55) 4004-6899;si
+00207;Luis Gómez;Ciudad de México;39;MXN 66,591;2 sep 2021;luis.gomez207@correo.com;5514330566;x
+00208;Jorge Núñez;Monterrey;33;$23,300.67;1-3-2020; JORGE.NUNEZ208@Correo.com;(55) 9455-8524;0
+00209;Lucía Torres;Guadalajara;22;32695;16/11/2019; LUCIA.TORRES209@Correo.com;(55) 9290-3585;si
+00210;Carlos Ruiz;Ciudad de México;N/A;64959;25-9-2020;carlos.ruiz210@correo.com;55 1307 5456;si
+00211;Sofía Díaz;Querétaro;29;$34,656.33;6-12-2019; SOFIA.DIAZ211@Correo.com;5571076608;1
+00212;Luis Gómez;Monterrey;49;73298;7-7-2023; LUIS.GOMEZ212@Correo.com;55 3591 5469;0
+00213;María López;puebla;26;$36,554.75;2025-02-15;maria.lopez213@correo.com;5581696814;x
+00214;Carlos Ruiz;Cd. de México;43;75,452.89;19 ago 2022;carlos.ruiz214@correo.com;(55) 1721-6488;No
+00215;Diego Vega;querétaro;57;69,398.35;19/07/2019;diego.vega215@correo.com;5596943314;No
+00014;María López;Querétaro;49;49,795.48;2019-01-26;maria.lopez14@correo.com;(55) 2868-9916;No
+00217;Carlos Ruiz;Ciudad de México;59;MXN 10,223;2019-08-25;carlos.ruiz217@correo.com;55 2922 7104;si
+00218;LUCÍA TORRES;ciudad de méxico;54;$50,806.66;22-1-2024; LUCIA.TORRES218@Correo.com;55 1102 4376;x
+00219;Carlos Ruiz;Puebla;58;$34,497.18;2019-12-08;carlos.ruiz219@correo.com;(55) 5063-0801;1
+00022;Luis Gómez;Querétaro;23;MXN 7,901;2021-10-05;luis.gomez22@correo.com;5524690326;no
+00184;MARÍA LÓPEZ;Ciudad de  México ;37;69,182.00;11/05/2021;maria.lopez184@correo.com;5599306144;0
+00222;Carlos Ruiz;Querétaro;45;$23,444.40;2019-01-23;carlos.ruiz222@correo.com;5567817452;x
+00223;Sofía Díaz;Monterey;25;MXN 80,841;27-10-2025; SOFIA.DIAZ223@Correo.com;(55) 1176-6340;1
+00224;Carlos Ruiz;Monterrey;53;MXN 73,409;2024-06-12;carlos.ruiz224@correo.com;5571476205;No
+00225;Luis Gómez;guadalajara;64;84,196.80;20/08/2023;luis.gomez225@correo.com;(55) 4815-8926;Sí
+00226;  Sofía Díaz ;Querétaro;60;$12,413.84;2024-07-10;sofia.diaz226@correo.com;5581897548;si
+00227;Diego Vega;Querétaro;36;77192;14/07/2021; DIEGO.VEGA227@Correo.com;(55) 2272-9781;Sí
+00228;Luis Gómez;Guadalajara;61;$72,960.92;26-3-2019;luis.gomez228@correo.com;5516127855;Sí
+00229;Carlos Ruiz;ciudad de méxico;36;82120;06/12/2023; CARLOS.RUIZ229@Correo.com;(55) 4377-5353;si
+00230;María López;Monterrey;N/A;66486;16-11-2020;maria.lopez230@correo.com;(55) 9907-1685;Sí
+00231;Luis Gómez;Puebla;50;44,402.60;2020-07-15;luis.gomez231@correo.com;(55) 4571-4002;1
+00232;Carlos Ruiz;Puebla;55;MXN 79,416;2019-01-14;carlos.ruiz232@correo.com;(55) 7851-5969;no
+00233;María López;Ciudad de México;59;58709;23 feb 2019; MARIA.LOPEZ233@Correo.com;5578388847;Sí
+00234;ANA PÉREZ;Querétaro;68;57,788.63;2022-06-24; ANA.PEREZ234@Correo.com;5597351334;x
+00235;  Carlos Ruiz ;CIUDAD DE MEXICO;31;$22,549.84;22/01/2022;carlos.ruiz235@correo.com;5574989543;1
+00236;DIEGO VEGA;Guadalajara;32;MXN 31,171;25-4-2021;diego.vega236@correo.com;(55) 5605-8747;1
+00237;Ana Pérez;Guadalajara;35;MXN 49,733;2020-05-08; ANA.PEREZ237@Correo.com;5530018464;1
+00238;Carlos Ruiz;PUEBLA;69;58,612.97;23 may 2024;carlos.ruiz238@correo.com;5523972566;SI
+00239;  Lucía Torres ;Monterrey;60;MXN 41,809;19-9-2024;lucia.torres239@correo.com;(55) 3586-1741;no
+00240;Sofía Díaz;Guadalajara;52;$61,681.13;16/11/2023;sofia.diaz240@correo.com;(55) 1128-9888;SI
+00241;Carlos Ruiz;puebla;53;77,207.09;23-12-2021; CARLOS.RUIZ241@Correo.com;5558977006;no
+00242;  Lucía Torres ;Querétaro;23;32899;25 dic 2021; LUCIA.TORRES242@Correo.com;55 7465 3243;SI
+00243;Sofía Díaz;Querétaro;59;66979;21-5-2025;sofia.diaz243@correo.com;(55) 9068-1784;Sí
+00145;María López;Monterrey;52;MXN 21,730;5-2-2024;maria.lopez145@correo.com;(55) 6588-5160;0
+00245;Sofía Díaz;ciudad de méxico;30;20,539.74;26/12/2021;no tiene;5521877023;1
+00246;Diego Vega;Monterrey;24;$11,945.39;5-5-2024; DIEGO.VEGA246@Correo.com;5528933413;Sí
+00247;  Lucía Torres ;puebla;33;$43,851.32;7 mar 2023; LUCIA.TORRES247@Correo.com;55 4103 6952;x
+00248;Carlos Ruiz;querétaro;34;47704;01/01/2024;;5549031298;No
+00249;Sofía Díaz;monterrey;33;61920;17-6-2022;sofia.diaz249@correo.com;5552345935;No
+00250;Carlos Ruiz;PUEBLA;26;MXN 74,853;2023-05-25;carlos.ruiz250@correo.com;(55) 9371-6981;No
+00251;Lucía Torres;Monterrey;68;$55,262.09;3-8-2025;;5527307649;no
+00252;Jorge Núñez;Puebla;28;$82,154.79;25/05/2019;jorge.nunez252@correo.com;(55) 1948-1061;0
+00253;Lucía Torres;Monterrey;34;MXN 14,152;6-4-2022; LUCIA.TORRES253@Correo.com;55 3709 3986;x
+00254;Jorge Núñez;GUADALAJARA ;49;83146;24-3-2021;jorge.nunez254@correo.com;5566159239;1
+00255;  Ana Pérez ;Ciudad de México;39;75730;20-6-2021; ANA.PEREZ255@Correo.com;5524796426;0
+00256;Carlos Ruiz;Ciudad de México;65;30929;27-7-2022;carlos.ruiz256@correo.com;55 5515 2035;SI
+00257;María López;Querétaro;22;83376;26/08/2022;maria.lopez257@correo.com;5543466491;Sí
+00102;Luis Gómez;Querétaro;47;25,340.03;9-1-2020;luis.gomez102@correo.com;5513729374;x
+00259;Luis Gómez;Puebla;31;MXN 31,269;21 may 2022; LUIS.GOMEZ259@Correo.com;55 5181 2063;si
+00260;Luis Gómez;Puebla;19;23219;2023-06-22;luis.gomez260@correo.com;(55) 1468-2218;SI
+00261;Sofía Díaz;Querétaro;41;$54,095.19;24 jun 2020;sofia.diaz261@correo.com;(55) 2033-4507;1
+00262;Diego Vega;Querétaro;19;81,619.80;2020-01-21;diego.vega262@correo.com;5517438951;No
+00263;Carlos Ruiz;Guadalajra;N/A;27213;7 jul 2020;carlos.ruiz263@correo.com;(55) 1076-1203;No
+00264;  María López ;Guadalajara;31;MXN 15,565;23/10/2024; MARIA.LOPEZ264@Correo.com;55 6696 3452;Sí
+00265;Luis Gómez;Querétaro;28;23883;08/12/2022;luis.gomez265@correo.com;(55) 6504-6459;SI
+00266;María López;Guadalajara;26;MXN 44,418;16 oct 2025; MARIA.LOPEZ266@Correo.com;(55) 3656-9121;SI
+00267;Lucía Torres;Ciudad de México;41;MXN 61,987;2024-03-15;lucia.torres267@correo.com;(55) 7399-5216;0
+00268;María López;Querétaro;66;18335;26-7-2024;maria.lopez268@correo.com;(55) 3948-4631;0
+00269;María López;Ciudad de México;70;$35,348.89;18-9-2021;maria.lopez269@correo.com;(55) 2560-2955;no
+00270;Luis Gómez;Monterrey;59;MXN 32,925;2020-12-13;luis.gomez270@correo.com;55 1798 2875;No
+00271;Luis Gómez;Ciudad de México;54;67,285.93;2 abr 2022;luis.gomez271@correo.com;55 2250 4882;SI
+00032;Diego Vega;ciudad de méxico;51;27,955.26;2020-02-19;diego.vega32@correo.com;(55) 4513-9404;no
+00273;Ana Pérez;Ciudad de México;63;19,638.27;12/10/2020; ANA.PEREZ273@Correo.com;(55) 6831-1793;No
+00097;Lucía Torres;Puebla;33;7131;2021-07-06; LUCIA.TORRES97@Correo.com;5586760223;x
+00275;María López;Monterrey;60 años;MXN 77,625;1 oct 2023; MARIA.LOPEZ275@Correo.com;55 9066 6233;SI
+00276;María López;PUEBLA;430;$69,560.74;14/06/2025;maria.lopez276@correo.com;(55) 9894-5271;SI
+00277;Sofía Díaz;Guadalajara;430;52232;25-11-2021;sofia.diaz277@correo.com;55 8698 8703;si
+00278;Ana Pérez;Guadalajara;24;MXN 52,749;03/01/2024;ana.perez278@correo.com;55 2525 9010;no
+00279;Jorge Núñez;Cd. de México;-999;MXN 35,900;23-10-2025; JORGE.NUNEZ279@Correo.com;(55) 5264-0504;si
+00280;Sofía Díaz;Ciudad de México;53;MXN 34,427;2025-04-09; SOFIA.DIAZ280@Correo.com;5521661946;Sí
+00281;Luis Gómez;Monterrey;57;$70,546.13;27-3-2024; LUIS.GOMEZ281@Correo.com;(55) 3994-7499;no
+00282;Sofía Díaz;Ciudad de México;53;MXN 23,555;2022-06-22;sofia.diaz282@correo.com;(55) 9758-8142;No
+00283;Luis Gómez;Querétaro;29;43626;4 jun 2023;luis.gomez283@correo.com;5556010493;SI
+00284;Jorge Núñez;Puebla;30;$22,956.70;21-8-2021;jorge.nunez284@correo.com;(55) 5862-9821;SI
+00285;Sofía Díaz;Monterrey;34;39,798.48;2023-02-07;sofia.diaz285@correo.com;5548479766;Sí
+00286;Luis Gómez;Monterrey;55;34,302.13;07/10/2019;luis.gomez286@correo.com;(55) 2632-4404;1
+00287;Ana Pérez;Ciudad de México;63;65207;14-3-2023;no tiene;(55) 1730-7975;SI
+00288;  María López ;Monterrey;42;19,336.90;2019-10-26;maria.lopez288@correo.com;55 8611 6052;x
+00289;Ana Pérez;CIUDAD DE MEXICO;430;76838;27 feb 2020;ana.perez289@correo.com;(55) 5503-2704;Sí
+00290;Ana Pérez;Querétaro;;65850;14-2-2024;ana.perez290@correo.com;5569981970;0
+00291;Lucía Torres;Guadalajara;50;57,546.37;2025-11-26; LUCIA.TORRES291@Correo.com;5555009186;No
+00292;Carlos Ruiz;PUEBLA;24;MXN 61,727;2019-04-14;carlos.ruiz292@correo.com;(55) 5889-9130;1
+00293;Lucía Torres;ciudad de méxico;22;$78,756.02;22 sep 2022; LUCIA.TORRES293@Correo.com;(55) 9990-2337;si
+00294;Diego Vega;Guadalajra;46;$61,402.45;2025-12-26;diego.vega294@correo.com;5542215541;no
+00295;Jorge Núñez;Puebla;36;21,012.74;24 sep 2019;jorge.nunez295@correo.com;55 3085 4308;si
+00296;Carlos Ruiz;Cd. de México;24;MXN 31,828;18/10/2024; CARLOS.RUIZ296@Correo.com;55 7482 2636;No
+00297;María López;querétaro;61;$29,866.19;23 nov 2025; MARIA.LOPEZ297@Correo.com;55 4341 5188;0
+00298;Ana Pérez;Monterrey;65;74247;3-6-2022;ana.perez298@correo.com;(55) 4138-0756;1
+00299;Ana Pérez;Monterrey;21;76418;11-4-2025; ANA.PEREZ299@Correo.com;(55) 3496-7253;x
+00300;  Jorge Núñez ;Puebla;47;19,005.28;12-3-2024;jorge.nunez300@correo.com;(55) 4293-4023;SI
+00301;Carlos Ruiz;Guadalajara;42;MXN 28,186;1 may 2023; CARLOS.RUIZ301@Correo.com;55 1148 6906;1
+00104;Ana Pérez;Guadalajara;33;36,101.44;4 ago 2025;ana.perez104@correo.com;(55) 7071-1220;si
+00303;Carlos Ruiz; Monterrey;34;51822;19-1-2019;carlos.ruiz303@correo.com;5590793053;No
+00304;Jorge Núñez;Ciudad de México;26;MXN 58,003;19/06/2020; JORGE.NUNEZ304@Correo.com;55 7975 0938;x
+00204;Lucía Torres;Ciudad de México;29;$56,444.94;13-7-2025; LUCIA.TORRES204@Correo.com;(55) 5520-8999;SI
+00306;  María López ;Querétaro;54;81582;2025-12-15; MARIA.LOPEZ306@Correo.com;55 3852 2291;si
+00307;Ana Pérez;Puebla;48;47,256.19;17 sep 2019;ana.perez307@correo.com;5582620353;1
+00308;SOFÍA DÍAZ;Monterrey;58;15922;2020-06-22; SOFIA.DIAZ308@Correo.com;(55) 1304-2030;No
+00309;Lucía Torres; Monterrey;48;$70,575.46;8-7-2019;lucia.torres309@correo.com;(55) 1566-0903;SI
+00310;María López;Monterrey;51;20388;18/09/2021;maria.lopez310@correo.com;5592757077;No
+00311;Carlos Ruiz;Puebla;39;MXN 35,393;2023-03-27;carlos.ruiz311@correo.com;55 2084 3229;SI
+00312;María López;Queretaro;47;42,405.73;7-3-2025;maria.lopez312@correo.com;5513494345;si
+00313;Ana Pérez;Guadalajara;61;77,619.83;26-10-2022;ana.perez313@correo.com;55 1790 7041;x
+00314;María López;Puebla;48;71,702.67;24/05/2021;maria.lopez314@correo.com;5563162708;1
+00315;Diego Vega;Ciudad de México;68;34,841.39;16 jun 2020;diego.vega315@correo.com;(55) 3068-1427;No
+00316;Carlos Ruiz;Monterrey;25;16453;19/10/2022; CARLOS.RUIZ316@Correo.com;(55) 1025-5155;SI
+00317;Luis Gómez;Puebla;46;$41,069.66;06/07/2020; LUIS.GOMEZ317@Correo.com;(55) 6825-1346;No
+00318;Carlos Ruiz;Puebla;50;79,536.20;2022-01-25;carlos.ruiz318@correo.com;55 5112 4577;SI
+00319;Diego Vega;Ciudad de México;29;$49,953.30;2019-10-28;diego.vega319@correo.com;(55) 2128-2927;x
+00250;Carlos Ruiz;PUEBLA;26;MXN 74,853;2023-05-25;carlos.ruiz250@correo.com;(55) 9371-6981;No
+00321;Carlos Ruiz;puebla;19;MXN 42,275;08/01/2025;carlos.ruiz@@correo;55 6526 4176;no
+00322;Diego Vega;Puebla;52;MXN 20,897;2025-07-07;diego.vega322@correo.com;5587151380;si
+00323;LUCÍA TORRES;Ciudad de  México ;59;70792;21/12/2022;lucia.torres323@correo.com;5598147369;x
+00324;Carlos Ruiz;monterrey;61;30,033.89;2019-02-24;;55 5948 6524;0
+00325;Diego Vega;Monterrey;47;24,788.04;21 ago 2021; DIEGO.VEGA325@Correo.com;(55) 8464-8433;x
+00326;  María López ;Puebla;58;MXN 47,501;27/05/2020;maria.lopez326@correo.com;5565865602;x
+00327;Diego Vega;ciudad de méxico;44;MXN 8,508;26 mar 2021;no tiene;5577614628;No
+00328;Sofía Díaz;Puebla;56;$10,658.91;14-11-2023;sofia.diaz328@correo.com;5525014648;No
+00329;Sofía Díaz;PUEBLA;20;30328;2024-11-17;sofia.diaz329@correo.com;(55) 7653-9088;no
+00330;Lucía Torres;Queretaro;46;70,517.82;21/09/2020;lucia.torres@@correo;(55) 3354-9122;No
+00331;Luis Gómez;Monterrey;25;MXN 48,237;13 abr 2019;luis.gomez331@correo.com;55 6027 8380;no
+00332;Lucía Torres;Guadalajara;28;MXN 84,420;2019-02-08;lucia.torres332@correo.com;(55) 3314-6819;x
+00333;Jorge Núñez;Guadalajara;61;76,587.34;2022-06-28;jorge.nunez333@correo.com;5583940174;no
+00334;  Lucía Torres ;Ciudad de México;33;MXN 74,199;04/01/2025; LUCIA.TORRES334@Correo.com;55 1326 0396;0
+00335;Carlos Ruiz;puebla;42;$72,745.68;19 dic 2024;carlos.ruiz335@correo.com;5563497972;1
+00336;Jorge Núñez;Querétaro;31;32438;2-2-2023; JORGE.NUNEZ336@Correo.com;(55) 9666-2911;x
+00337;Jorge Núñez;Ciudad de México;30;60,327.50;7 mar 2020;jorge.nunez337@correo.com;55 5473 5914;SI
+00338;Diego Vega;ciudad de méxico;20;$46,326.47;28/04/2022;diego.vega338@correo.com;(55) 4191-7219;0
+00339;Ana Pérez;Monterey;31;$9,092.80;28 jul 2025;ana.perez339@correo.com;5560147255;Sí
+00340;Lucía Torres;Querétaro;50;MXN 45,375;16 feb 2024;lucia.torres340@correo.com;55 2554 1864;no
+00341;  Sofía Díaz ;Ciudad de México;34;$15,072.93;18/05/2021;sofia.diaz341@correo.com;55 8597 2214;x
+00342;María López;Querétaro;38;$61,986.13;2020-06-23;;(55) 3210-8744;No
+00343;  Jorge Núñez ;Querétaro;70;MXN 26,282;26 mar 2021;jorge.nunez343@correo.com;(55) 4877-4965;no
+00344;Luis Gómez;Guadalajara;19;$79,383.43;03/06/2021; LUIS.GOMEZ344@Correo.com;55 5074 9046;si
+00345;María López;Puebla;26;70,208.92;28-1-2019;maria.lopez345@correo.com;(55) 3441-9149;1
+00346;María López;Monterrey;44;51216;20/05/2025;maria.lopez346@correo.com;5559928688;si
+00347;  Ana Pérez ;Monterrey;66;43,402.77;3-2-2022; ANA.PEREZ347@Correo.com;5531725152;Sí
+00348;Luis Gómez;GUADALAJARA ;22;$42,067.85;07/06/2022;luis.gomez348@correo.com;(55) 5654-7056;SI
+00349;Lucía Torres;monterrey;32;MXN 21,634;2021-07-20;lucia.torres349@correo.com;(55) 8607-8584;no
+00350;María López;Querétaro;19;72476;2022-11-04; MARIA.LOPEZ350@Correo.com;(55) 5130-0028;x
+00351;Diego Vega;Querétaro;27;$46,021.99;2022-12-26; DIEGO.VEGA351@Correo.com;(55) 7670-3796;0
+00352;Lucía Torres;Guadalajara;62;83,285.62;7 jul 2021; LUCIA.TORRES352@Correo.com;55 7098 5365;No
+00353;Diego Vega;Puebla;55;MXN 80,253;13-5-2021; DIEGO.VEGA353@Correo.com;(55) 1498-8729;Sí
+00354;Sofía Díaz;Ciudad de México;34;MXN 77,218;2023-02-02;sofia.diaz354@correo.com;(55) 2240-2149;no
+00355;Jorge Núñez;puebla;24;64466;8-8-2021;jorge.nunez355@correo.com;(55) 3138-3497;SI
+00356;Lucía Torres;querétaro;42;$56,821.06;13/06/2023;lucia.torres356@correo.com;5511730257;1
+00357;Carlos Ruiz; Monterrey;41;MXN 34,776;2019-01-19;carlos.ruiz357@correo.com;55 6211 3366;No
+00358;Carlos Ruiz;Puebla;49;$43,802.16;10/05/2024;carlos.ruiz358@correo.com;55 9377 1888;x
+00359;Carlos Ruiz;Monterrey;20;63,904.98;24-7-2020;carlos.ruiz359@correo.com;5589047363;0
+00360;Sofía Díaz;Querétaro;61;8025;25/06/2020; SOFIA.DIAZ360@Correo.com;5555930220;no
+00361;  Sofía Díaz ;guadalajara;59;21016;15 oct 2019; SOFIA.DIAZ361@Correo.com;55 7943 2737;0
+00362;María López;Puebla;27;60,800.19;02/04/2020;maria.lopez362@correo.com;55 2754 7934;x
+00363;  Carlos Ruiz ;Puebla;49;10212;16/02/2021;carlos.ruiz363@correo.com;55 3341 4285;SI
+00364;Carlos Ruiz;Querétaro;49;68,250.74;1 jun 2025; CARLOS.RUIZ364@Correo.com;55 8325 5214;x
+00365;Luis Gómez;Monterrey;25;57101;2024-02-14;luis.gomez365@correo.com;(55) 9393-4323;no
+00366;Ana Pérez;Guadalajara;24;52,365.44;2024-02-22;ana.perez366@correo.com;55 1588 3839;x
+00367;Sofía Díaz;Monterrey;45;10,207.94;24/04/2022;sofia.diaz367@correo.com;55 9534 5998;x
+00368;Ana Pérez;Puebla;22;$45,875.11;5 dic 2022; ANA.PEREZ368@Correo.com;(55) 7875-1332;0
+00369;Luis Gómez;Puebla;42;46,894.16;2023-04-05;luis.gomez369@correo.com;5552033310;Sí
+00370;Carlos Ruiz;Puebla;65;MXN 60,144;2025-08-06; CARLOS.RUIZ370@Correo.com;(55) 3804-8087;No
+00371;  Jorge Núñez ;Querétaro;52;$60,355.68;2024-05-19; JORGE.NUNEZ371@Correo.com;55 6651 4379;1
+00372;Lucía Torres;Guadalajara;42;27376;2023-02-15; LUCIA.TORRES372@Correo.com;(55) 6304-4698;1
+00373;María López;Ciudad de México;37;77,964.25;8 nov 2025; MARIA.LOPEZ373@Correo.com;(55) 7303-6139;1
+00374;Diego Vega;Guadalajara;46;MXN 70,098;2025-10-05;diego.vega374@correo.com;(55) 6649-7486;si
+00375;Carlos Ruiz;Querétaro;24;21179;2024-02-11;carlos.ruiz375@correo.com;5593656700;Sí
+00376;Carlos Ruiz;Guadalajara;53;47191;9 nov 2023;carlos.ruiz376@correo.com;55 4516 4999;SI
+00377;Carlos Ruiz;Monterey;44;19072;27-7-2019;carlos.ruiz377@correo.com;(55) 8051-1593;no
+00378;Jorge Núñez;Puebla;57;33228;23 nov 2019;jorge.nunez378@correo.com;5544881655;x
+00379;Sofía Díaz;Monterrey;62;$61,452.68;01/01/2023;sofia.diaz379@correo.com;5580908945;0
+00380;Jorge Núñez;PUEBLA;35;38015;2025-09-10;jorge.nunez380@correo.com;55 9124 9424;no
+00381;Ana Pérez;Ciudad de México;41;33497;6-11-2020;ana.perez381@correo.com;55 2487 6821;x
+00382;Lucía Torres;Querétaro;21;57,718.72;02/10/2019;lucia.torres382@correo.com;55 2455 7004;0
+00383;Sofía Díaz;Monterey;29;30,635.27;18/06/2023; SOFIA.DIAZ383@Correo.com;55 2178 9779;si
+00384;Luis Gómez;Queretaro;28;$38,784.24;23 mar 2019; LUIS.GOMEZ384@Correo.com;55 2952 2180;1
+00385;Diego Vega;Puebla;21;47033;23 jun 2019;diego.vega385@correo.com;55 8434 4371;SI
+00386;Sofía Díaz;Ciudad de México;61;70179;6 sep 2023;sofia.diaz386@correo.com;5527895620;x
+00387;Ana Pérez;guadalajara;65;18,907.52;28 sep 2020; ANA.PEREZ387@Correo.com;5510627200;x
+00236;DIEGO VEGA;Guadalajara;32;MXN 31,171;25-4-2021;diego.vega236@correo.com;(55) 5605-8747;1
+00389;DIEGO VEGA;Guadalajara;70;MXN 57,787;2023-09-05; DIEGO.VEGA389@Correo.com;(55) 6339-7849;x
+00390;Luis Gómez;Ciudad de México;39;MXN 57,510;15-9-2023;luis.gomez390@correo.com;(55) 5654-6739;No
+00391;  Luis Gómez ;Querétaro;27;58,961.30;08/04/2020;luis.gomez@@correo;5548442694;0
+00392;Lucía Torres;Querétaro;67;MXN 62,714;28-8-2022; LUCIA.TORRES392@Correo.com;55 7254 5942;Sí
+00393;Diego Vega;Guadalajra;66;32642;2021-07-20; DIEGO.VEGA393@Correo.com;(55) 5419-1833;Sí
+00394;Luis Gómez;Puebla;65;$46,146.21;14-4-2021; LUIS.GOMEZ394@Correo.com;5513428983;1
+00395;  Lucía Torres ;Queretaro;41;26857;02/10/2019;lucia.torres395@correo.com;(55) 9757-7261;1
+00396;Jorge Núñez;ciudad de méxico;66;42,787.76;18-12-2020;jorge.nunez396@correo.com;55 7365 8297;No
+00397;Ana Pérez;Guadalajara;47;73041;2022-04-01;ana.perez397@correo.com;(55) 2718-1043;SI
+00398;Ana Pérez;Querétaro;sin dato;$25,848.66;03/04/2022;ana.perez398@correo.com;(55) 2326-1094;0
+00399;María López;Puebla;29;$21,380.57;4 nov 2024;maria.lopez399@correo.com;5524110637;1
+00400;Lucía Torres;Puebla;43;40,019.11;2022-05-18;lucia.torres400@correo.com;5584729790;No
+00401;Lucía Torres;Querétaro;46;18,158.71;2021-06-03; LUCIA.TORRES401@Correo.com;55 3419 2575;x
+;;;;;;;;
+00402;Ana Pérez;Querétaro;20;16855;7-6-2022;ana.perez402@correo.com;(55) 8272-9545;No
+00403;Ana Pérez;Ciudad de México;19;MXN 15,507;24 jul 2023; ANA.PEREZ403@Correo.com;55 1222 0233;SI
+00404;Diego Vega;Monterrey;68;8543;2021-01-03; DIEGO.VEGA404@Correo.com;55 1056 9002;x
+00405;Luis Gómez;monterrey;53;25,299.94;2019-11-11;luis.gomez405@correo.com;55 6570 1169;SI
+00406;Ana Pérez;CIUDAD DE MEXICO;33;$37,530.38;22/07/2021;ana.perez406@correo.com;5576588835;No
+00407;Diego Vega;Guadalajara;40;MXN 38,834;2019-02-04; DIEGO.VEGA407@Correo.com;5575270900;Sí
+00408;Carlos Ruiz;Querétaro;44;57076;6 ago 2024; CARLOS.RUIZ408@Correo.com;5572597795;No
+00409;Jorge Núñez;Ciudad de México;53;15,726.34;21/11/2024;jorge.nunez409@correo.com;5531517034;No
+00410;Carlos Ruiz;Monterey;42;46408;2024-10-16;carlos.ruiz410@correo.com;(55) 7331-9642;x
+00411;Diego Vega;Querétaro;19;MXN 59,535;2023-02-22;diego.vega411@correo.com;5549910937;x
+00412;Lucía Torres;Monterrey;35;39480;4 jul 2022;lucia.torres412@correo.com;(55) 2825-4140;SI
+00413;  Carlos Ruiz ;Puebla;29;MXN 37,476;2021-12-11;carlos.ruiz413@correo.com;5581101154;si
+00414;Luis Gómez;Ciudad de México;34;82163;19 jul 2024;luis.gomez414@correo.com;55 3177 8075;Sí
+00415;Carlos Ruiz;Guadalajara;47;$43,610.40;14-7-2022;carlos.ruiz415@correo.com;55 6866 4248;x
+00269;María López;Ciudad de México;70;$35,348.89;18-9-2021;maria.lopez269@correo.com;(55) 2560-2955;no
+00417;Ana Pérez;PUEBLA;38;12,504.11;12 ago 2022;ana.perez417@correo.com;(55) 5541-1000;si
+00418;Jorge Núñez;Monterrey;45;7,407.23;8 jun 2020; JORGE.NUNEZ418@Correo.com;(55) 8572-9544;Sí
+00419;Carlos Ruiz;Monterrey;65;$52,404.91;12 may 2024;carlos.ruiz419@correo.com;55 6045 3341;No
+00420;  Diego Vega ;Queretaro;49;39318;2025-02-04; DIEGO.VEGA420@Correo.com;(55) 4011-7578;x
+00421;Diego Vega;guadalajara;63;74,325.41;9 ago 2020;diego.vega421@correo.com;55 4535 8963;no
+00422;Ana Pérez;Monterrey;29;MXN 55,062;01/08/2020;ana.perez422@correo.com;(55) 8214-2244;Sí
+00423;Luis Gómez;Guadalajara;47;$75,133.38;17/04/2020; LUIS.GOMEZ423@Correo.com;(55) 5214-5071;SI
+00424;  Lucía Torres ;Ciudad de México;49;40,036.76;04/12/2020;lucia.torres424@correo.com;55 2157 6984;0
+00425;Luis Gómez;Ciudad de México;27;MXN 52,229;3-6-2025;luis.gomez425@correo.com;5563736995;Sí
+00426;Luis Gómez;Puebla;34;23,840.26;2019-10-05;luis.gomez426@correo.com;(55) 3355-6472;si
+00427;Carlos Ruiz;Querétaro;19;$39,863.92;08/02/2019;carlos.ruiz427@correo.com;(55) 2433-9624;0
+00428;Carlos Ruiz;Ciudad de México;22;MXN 52,037;19-1-2020;carlos.ruiz428@correo.com;5530184090;x
+00429;Luis Gómez;monterrey;N/A;70,437.05;09/06/2021; LUIS.GOMEZ429@Correo.com;5559829558;Sí
+00430;Sofía Díaz;Monterrey;35;$35,469.49;2024-08-19;sofia.diaz430@correo.com;5544433205;x
+00431;Lucía Torres;PUEBLA;;$45,042.86;2021-06-07;;(55) 7384-5145;si
+00432;Lucía Torres;Queretaro;21;8,402.40;2019-06-04;lucia.torres432@correo.com;55 3583 7686;si
+00433;Lucía Torres;Monterrey;30;$7,582.48;2023-10-15;lucia.torres433@correo.com;(55) 3438-6092;Sí
+00434;Carlos Ruiz;Guadalajara;23;36533;11/02/2022;carlos.ruiz434@correo.com;(55) 2920-3724;no
+00435;Sofía Díaz;Puebla;53;MXN 44,751;2019-05-16; SOFIA.DIAZ435@Correo.com;(55) 9544-5006;SI
+00436;Ana Pérez;Querétaro;70;MXN 21,275;10-11-2020;ana.perez436@correo.com;55 7860 3135;Sí
+00437;Sofía Díaz;Querétaro;60;MXN 25,890;21/02/2025;sofia.diaz437@correo.com;(55) 9775-8910;No
+00438;Jorge Núñez;querétaro;50;$42,044.40;22/02/2021;jorge.nunez438@correo.com;5544725704;Sí
+00439;  Jorge Núñez ;Monterrey;31;$12,814.20;12-4-2022;jorge.nunez439@correo.com;5590669607;No
+00440;Jorge Núñez;Querétaro;42;$7,679.03;7-2-2022;jorge.nunez440@correo.com;5511894676;1
+00441;María López;Guadalajara;42;80,893.22;27/08/2023; MARIA.LOPEZ441@Correo.com;55 7461 0226;Sí
+00442;Luis Gómez;Querétaro;41;12,395.74;18 ago 2024;luis.gomez442@correo.com;55 8052 0259;SI
+00443;Lucía Torres;PUEBLA;27;83,226.53;17 may 2025;lucia.torres443@correo.com;55 6840 9910;no
+00444;María López;Querétaro;31;59775;14/05/2020; MARIA.LOPEZ444@Correo.com;(55) 2616-2610;1
+00445;Jorge Núñez;Querétaro;46;44576;6-10-2020;jorge.nunez445@correo.com;5541401081;no
+00446;Diego Vega;Puebla;67;14149;2022-06-04;diego.vega446@correo.com;(55) 1839-0009;no
+00447;Luis Gómez;querétaro;48;8,914.16;28-6-2020;luis.gomez447@correo.com;(55) 5208-0982;x
+00448;Lucía Torres;Querétaro;68;$28,592.11;5-11-2020;lucia.torres448@correo.com;55 7532 4833;0
+00449;Ana Pérez;guadalajara;21;49332;16-9-2019; ANA.PEREZ449@Correo.com;(55) 1501-1075;0
+00450;Jorge Núñez;CIUDAD DE MEXICO;68;$36,517.33;2023-11-07;jorge.nunez450@correo.com;55 3183 6137;SI
+00451;Luis Gómez;Querétaro;52;$68,612.58;03/08/2020;luis.gomez451@correo.com;55 2008 4034;x
+00452;Luis Gómez;Puebla;37;35,789.94;2021-08-02;luis.gomez452@correo.com;55 1207 8857;x
+00453;  Lucía Torres ;Querétaro;;54,208.73;19/01/2019;lucia.torres453@correo.com;55 6508 1637;1
+00454;Lucía Torres;puebla;63;$41,540.29;12-8-2023;lucia.torres454@correo.com;55 8073 9424;SI
+00455;Carlos Ruiz;PUEBLA;30;83,386.38;10 jul 2022;carlos.ruiz@@correo;(55) 4001-3751;x
+00456;Jorge Núñez;Monterrey;37;11,987.00;2021-03-28;jorge.nunez456@correo.com;(55) 9933-9129;no
+00457;CARLOS RUIZ;Queretaro;60;41,737.43;17/10/2025; CARLOS.RUIZ457@Correo.com;5530224073;x
+00458;Ana Pérez;querétaro;35;59,028.89;1-3-2022;ana.perez458@correo.com;(55) 9514-7367;SI
+00411;Diego Vega;Querétaro;19;MXN 59,535;2023-02-22;diego.vega411@correo.com;5549910937;x
+00460;Carlos Ruiz;monterrey;32;43749;4 dic 2022;carlos.ruiz460@correo.com;(55) 3297-2198;SI
+00461;Carlos Ruiz;Guadalajara;20;51710;28-6-2019;carlos.ruiz461@correo.com;55 4200 2071;no
+00462;Ana Pérez;Guadalajara;53;MXN 7,504;2023-12-25;ana.perez462@correo.com;55 8909 2529;No
+00463;  Ana Pérez ;monterrey;65;MXN 47,475;25-11-2022;ana.perez463@correo.com;(55) 9356-5292;x
+00464;Luis Gómez;Puebla;23;9,439.41;26-7-2022;luis.gomez464@correo.com;55 8063 0001;No
+00465;María López;Monterrey;63;$21,094.06;14/05/2022; MARIA.LOPEZ465@Correo.com;(55) 2040-4740;Sí
+00466;  Lucía Torres ;Guadalajra;42;83611;2024-01-04;lucia.torres466@correo.com;5565482933;No
+00467;Carlos Ruiz;Monterrey;23;13,668.80;08/06/2024; CARLOS.RUIZ467@Correo.com;55 6885 8907;x
+00468;Luis Gómez;Puebla;36;65444;2025-09-19;luis.gomez468@correo.com;55 7868 1416;no
+00469;Luis Gómez;Guadalajara;65;73667;26-6-2023;luis.gomez469@correo.com;(55) 2422-6238;0
+00470;Diego Vega;monterrey;59;78,723.50;1-6-2024; DIEGO.VEGA470@Correo.com;5518927471;no
+00471;  María López ;Ciudad de México;24;$74,967.86;27/08/2023;maria.lopez471@correo.com;(55) 2480-4587;Sí
+00472;María López;Ciudad de México;46;MXN 58,954;16/07/2020; MARIA.LOPEZ472@Correo.com;55 9464 0709;Sí
+00473;Carlos Ruiz;Querétaro;66;28,661.99;13/01/2022;carlos.ruiz473@correo.com;55 8830 1488;x
+00474;Ana Pérez;PUEBLA;45;45310;24-4-2022; ANA.PEREZ474@Correo.com;(55) 7717-5992;0
+00475;  Jorge Núñez ;Guadalajara;57;MXN 43,176;25-9-2022;jorge.nunez475@correo.com;5528790642;1
+00476;  Diego Vega ;PUEBLA;33;$32,588.70;25-4-2025; DIEGO.VEGA476@Correo.com;5564372745;Sí
+00477;Sofía Díaz;Puebla;66;13,068.81;06/12/2024;sofia.diaz477@correo.com;55 1527 2640;SI
+00478;Luis Gómez;monterrey;29;55480;18-1-2019; LUIS.GOMEZ478@Correo.com;5515073251;No
+00479;Luis Gómez;guadalajara;56;$66,639.54;2 may 2020;luis.gomez479@correo.com;5570803243;1
+00480;Lucía Torres;Querétaro;50;45,707.38;01/07/2021; LUCIA.TORRES480@Correo.com;55 3892 6007;SI
+00481;Luis Gómez;Puebla;64;$33,986.45;6 oct 2019; LUIS.GOMEZ481@Correo.com;55 8414 1344;SI
+00482;Carlos Ruiz;Cd. de México;50;$38,255.65;1-1-2021;carlos.ruiz482@correo.com;(55) 4784-7028;si
+00483;  Luis Gómez ;Querétaro;32;75,118.14;18/06/2024; LUIS.GOMEZ483@Correo.com;5598250208;Sí
+00484;María López;Ciudad de México;55;$9,376.42;7 nov 2020;maria.lopez484@correo.com;55 7423 4350;Sí
+00485;Ana Pérez;PUEBLA;35;MXN 27,012;18 sep 2021;ana.perez485@correo.com;(55) 2208-9844;no
+00486;Lucía Torres;Ciudad de México;31;51,236.70;2021-06-24;lucia.torres486@correo.com;5522307955;si
+00487;Ana Pérez;Cd. de México;430;MXN 7,930;22 sep 2023;ana.perez487@correo.com;5556819823;x
+00488;Luis Gómez;Guadalajra;69;MXN 35,250;27 dic 2023; LUIS.GOMEZ488@Correo.com;(55) 8572-3762;0
+00489;Lucía Torres;querétaro;45;48037;11 ago 2020;lucia.torres489@correo.com;55 1488 4315;Sí
+00490;Lucía Torres;Guadalajara;42 años;53,100.36;2024-06-26;lucia.torres490@correo.com;5588119573;Sí
+00491;Diego Vega;Monterey;63;MXN 68,973;2021-08-27; DIEGO.VEGA491@Correo.com;55 1173 7442;0
+00492;Jorge Núñez;Querétaro;58;MXN 22,018;5-3-2021; JORGE.NUNEZ492@Correo.com;5554149018;1
+00493;Carlos Ruiz;Ciudad de México;45;25,961.35;2019-05-05;carlos.ruiz493@correo.com;5573397187;No
+00494;Sofía Díaz;Puebla;52;$10,933.79;04/08/2019;sofia.diaz494@correo.com;5567914067;No
+00495;Jorge Núñez;Monterey;23;11,714.00;20-1-2024;jorge.nunez495@correo.com;55 8596 8629;Sí
+00496;Sofía Díaz;Monterrey;58;49877;14/12/2022; SOFIA.DIAZ496@Correo.com;(55) 1829-2783;No
+00497;Sofía Díaz;Guadalajara;23;66,294.25;14-3-2022;sofia.diaz497@correo.com;5580942263;Sí
+00498;Luis Gómez;Puebla;N/A;26491;8 mar 2023;luis.gomez498@correo.com;55 7526 1194;1
+00499;María López;puebla;39;MXN 83,848;2019-09-08; MARIA.LOPEZ499@Correo.com;5586251177;1
+00500;  Ana Pérez ; Monterrey;49;MXN 65,674;21 oct 2022;ana.perez500@correo.com;55 4092 7414;SI
+00207;Luis Gómez;Ciudad de México;39;MXN 66,591;2 sep 2021;luis.gomez207@correo.com;5514330566;x
+00502;Luis Gómez;Monterrey;56;12398;06/03/2024; LUIS.GOMEZ502@Correo.com;(55) 8580-0785;no
+00503;Diego Vega;Querétaro;43;$24,937.62;15 mar 2022;diego.vega503@correo.com;5559982410;1
+00504;SOFÍA DÍAZ;puebla;42;37822;6 jul 2020; SOFIA.DIAZ504@Correo.com;5580879029;0
+00505;Lucía Torres;Guadalajara;65;12,516.87;2022-10-05; LUCIA.TORRES505@Correo.com;5532290330;si
+00506;Luis Gómez;Monterrey;39;14312;11/10/2021; LUIS.GOMEZ506@Correo.com;5539660425;x
+00507;  María López ;puebla;44;72339;23/06/2025;maria.lopez507@correo.com;5562042623;no
+00022;Luis Gómez;Querétaro;23;MXN 7,901;2021-10-05;luis.gomez22@correo.com;5524690326;no
+00509;Sofía Díaz;Ciudad de México;69;MXN 59,485;5 feb 2025;sofia.diaz509@correo.com;(55) 6695-3420;x
+00510;LUCÍA TORRES;puebla;43;$76,659.19;2025-09-10;lucia.torres510@correo.com;55 5853 2841;x
+00511;María López;Guadalajara;48;MXN 45,180;21/08/2022;maria.lopez511@correo.com;5533813155;1
+00512;Jorge Núñez;Puebla;66;$7,372.85;21/02/2023;jorge.nunez512@correo.com;(55) 6235-3630;No
+00513;Jorge Núñez;monterrey;;50638;28 mar 2025; JORGE.NUNEZ513@Correo.com;5543647880;x
+00514;Ana Pérez;Monterrey;36;32360;12/12/2023;ana.perez514@correo.com;5536347173;0
+00515;Lucía Torres;Ciudad de México;45;MXN 77,768;01/03/2023; LUCIA.TORRES515@Correo.com;(55) 2769-3222;no
+00516;Sofía Díaz;Monterrey;62;36097;18/11/2021; SOFIA.DIAZ516@Correo.com;(55) 8780-8302;Sí
+00517;Sofía Díaz;Guadalajara;29;79711;15-11-2019;sofia.diaz517@correo.com;(55) 7665-5958;0
+00518;Jorge Núñez;Monterrey;44;78,402.87;8-8-2024;jorge.nunez518@correo.com;5542689954;No
+00519;Carlos Ruiz;PUEBLA;40;80617;24/08/2022;carlos.ruiz519@correo.com;5575765740;no
+00520;Carlos Ruiz;Querétaro;65;45694;02/12/2023; CARLOS.RUIZ520@Correo.com;55 2039 1194;si
+00521;DIEGO VEGA;Puebla;25;$48,848.99;4-12-2022; DIEGO.VEGA521@Correo.com;55 8294 7780;No
+00522;Luis Gómez;Querétaro;26;$78,303.32;6 jun 2019;luis.gomez522@correo.com;5523457522;1
+00523;  Ana Pérez ;Querétaro;42;MXN 18,772;26/08/2020;ana.perez523@correo.com;55 5344 6438;si
+00524;Diego Vega;Guadalajara;54;MXN 73,228;16/09/2019; DIEGO.VEGA524@Correo.com;5523353582;SI
+00525;Carlos Ruiz;Ciudad de México;25;66,116.46;2022-09-09;carlos.ruiz525@correo.com;55 2007 5717;no
+00526;  Luis Gómez ;Monterrey;25;MXN 60,928;28 ene 2024;luis.gomez526@correo.com;(55) 2277-8030;si
+00527;Carlos Ruiz;PUEBLA;57;$54,063.05;2019-11-10;carlos.ruiz527@correo.com;55 3075 4982;si
+00528;LUIS GÓMEZ;Monterrey;58;$46,280.47;16-12-2021;luis.gomez528@correo.com;5583225183;0
+00529;Jorge Núñez;Guadalajara;44;$41,837.39;2024-10-03;jorge.nunez529@correo.com;(55) 9844-2551;si
+00530;Sofía Díaz;Puebla;53;13526;5-12-2022;sofia.diaz530@correo.com;5571234280;1
+00531;Luis Gómez;Guadalajara;60;MXN 47,465;20 mar 2023; LUIS.GOMEZ531@Correo.com;55 9296 7560;Sí
+00532;Lucía Torres;Ciudad de México;58;MXN 29,755;2022-01-14; LUCIA.TORRES532@Correo.com;(55) 3644-4734;1
+00533;Carlos Ruiz;Monterrey;55;MXN 61,696;2020-07-25;carlos.ruiz533@correo.com;(55) 4701-8709;no
+00534;Jorge Núñez;Puebla;69;78663;2020-03-12; JORGE.NUNEZ534@Correo.com;5571917199;si
+00535;Lucía Torres;Querétaro;45;77,953.83;02/10/2024;lucia.torres535@correo.com;55 4568 6278;si
+00536;Jorge Núñez;Monterrey;56;17,232.90;17/07/2020;jorge.nunez536@correo.com;5511805581;x
+00537;Luis Gómez;Puebla;20;$34,972.55;13-3-2023;luis.gomez537@correo.com;55 2096 0178;x
+00538;Jorge Núñez;Querétaro;38;$59,292.12;13 nov 2022;jorge.nunez538@correo.com;55 2326 2294;Sí
+00539;María López;Ciudad de México;33;$23,831.35;19-1-2020;maria.lopez539@correo.com;(55) 4442-7171;SI
+00540;Carlos Ruiz;puebla;22;MXN 10,711;2-9-2022;carlos.ruiz540@correo.com;5530922182;No
+00541;Jorge Núñez;Ciudad de México;23;MXN 65,817;19/06/2022; JORGE.NUNEZ541@Correo.com;55 5606 5018;x
+00542;Jorge Núñez;Puebla;38;MXN 47,951;14 ago 2024;jorge.nunez542@correo.com;(55) 3362-2081;x
+00246;Diego Vega;Monterrey;24;$11,945.39;5-5-2024; DIEGO.VEGA246@Correo.com;5528933413;Sí
+00436;Ana Pérez;Querétaro;70;MXN 21,275;10-11-2020;ana.perez436@correo.com;55 7860 3135;Sí
+00545;Ana Pérez;Monterrey;53;$18,979.73;17 may 2023;ana.perez545@correo.com;(55) 4885-3729;si
+00546;Carlos Ruiz;Cd. de México;66;$14,889.16;18-5-2023;carlos.ruiz546@correo.com;(55) 2334-2251;No
+00547;Lucía Torres;CIUDAD DE MEXICO;62;59131;17-1-2021; LUCIA.TORRES547@Correo.com;(55) 6501-5127;x
+00548;  Jorge Núñez ;Querétaro;42;MXN 40,479;17/06/2021;jorge.nunez548@correo.com;55 3698 5970;No
+00549;  María López ;GUADALAJARA ;59;40,864.12;11-12-2023;maria.lopez549@correo.com;55 2635 3898;1
+00550;Lucía Torres;Querétaro;21;MXN 34,036;1 mar 2022; LUCIA.TORRES550@Correo.com;55 6805 2454;0
+00551;Ana Pérez;Puebla;48;$79,365.65;16-1-2022;ana.perez551@correo.com;55 8694 8512;No
+00552;Sofía Díaz;Ciudad de México;33;69964;27/08/2024;sofia.diaz552@correo.com;(55) 1722-0652;0
+00553;Luis Gómez;Monterrey;68;MXN 59,470;01/01/2024; LUIS.GOMEZ553@Correo.com;5572079403;0
+00195;Lucía Torres;Monterey;;MXN 44,080;15/05/2023; LUCIA.TORRES195@Correo.com;(55) 2115-3401;Sí
+00555;Ana Pérez;Queretaro;51;75,066.40;18 dic 2025;ana.perez555@correo.com;(55) 4066-1112;si
+00556;María López;Monterrey;33;53,061.02;04/08/2020;maria.lopez556@correo.com;5519098427;si
+00557;Lucía Torres;Ciudad de México;60;$26,003.76;2022-12-25; LUCIA.TORRES557@Correo.com;5560519737;no
+00558;María López;PUEBLA;69;76,912.19;27/07/2021; MARIA.LOPEZ558@Correo.com;55 4675 3664;No
+00559;Jorge Núñez;monterrey;61;49,673.42;18 may 2024;jorge.nunez559@correo.com;(55) 6285-9772;SI
+00560;Luis Gómez;Querétaro;33;47,370.32;4-8-2021;luis.gomez560@correo.com;55 9702 6002;0
+00561;Lucía Torres;Querétaro;43;$41,862.20;17 ago 2022;lucia.torres561@correo.com;55 1892 3600;Sí
+00562;Lucía Torres;Monterrey;45;35,422.89;2022-11-24;lucia.torres562@correo.com;55 5795 1057;No
+00563;Luis Gómez;Querétaro;34;58206;2021-10-17;luis.gomez563@correo.com;55 8027 3176;SI
+00564;Luis Gómez;GUADALAJARA ;41;63714;06/10/2024; LUIS.GOMEZ564@Correo.com;(55) 9687-3786;SI
+00565;María López;Querétaro;32;$74,277.95;22/09/2024;maria.lopez565@correo.com;(55) 5334-2805;1
+00566;  María López ;Puebla;37;8,455.55;13-12-2022; MARIA.LOPEZ566@Correo.com;5538580884;1
+00567;Lucía Torres;Monterrey;33;75275;08/07/2025;lucia.torres567@correo.com;55 6369 2046;No
+00568;Diego Vega;puebla;30;MXN 49,484;20/04/2019; DIEGO.VEGA568@Correo.com;5559766846;no
+00569;Lucía Torres;Puebla;20;24,878.35;15/09/2025;lucia.torres569@correo.com;(55) 8360-5980;si
+00570;Carlos Ruiz;monterrey;59;39980;2021-04-17;carlos.ruiz570@correo.com;5583831630;no
+00571;Jorge Núñez;Puebla;50;MXN 15,190;8 ago 2021;jorge.nunez571@correo.com;55 8857 6339;Sí
+00572;Ana Pérez;Ciudad de México;28;77950;26 oct 2021;ana.perez572@correo.com;55 8778 3014;no
+00573;  Diego Vega ;Ciudad de México;69;82896;1 dic 2021;diego.vega573@correo.com;55 4132 8362;No
+00574;  Jorge Núñez ;Guadalajara;53;$81,548.21;8 mar 2022;jorge.nunez574@correo.com;55 3702 4298;1
+00575;Jorge Núñez;Monterrey;56;78133;01/05/2022; JORGE.NUNEZ575@Correo.com;(55) 1205-7051;1
+00576;Ana Pérez;Cd. de México;51;$40,252.63;2021-08-03;ana.perez576@correo.com;55 7008 3479;No
+00577;Sofía Díaz;Guadalajara;32;68685;15-6-2022;sofia.diaz577@correo.com;(55) 8960-7249;si
+00578;Ana Pérez;querétaro;37;MXN 80,062;22-6-2023;ana.perez578@correo.com;(55) 2437-0789;No
+00579;Carlos Ruiz;Monterrey;70 años;MXN 21,261;16-4-2019;carlos.ruiz@@correo;(55) 3901-5287;Sí
+00580;Jorge Núñez;Ciudad de México;45;60262;7-9-2022;jorge.nunez@@correo;55 2286 2584;no
+00581;  María López ;Querétaro;70;60,058.30;23 feb 2022; MARIA.LOPEZ581@Correo.com;5579340927;Sí
+00582;  Sofía Díaz ;Ciudad de México;45;MXN 83,482;16-9-2019;sofia.diaz582@correo.com;5538587812;no
+00583;Luis Gómez;Querétaro;34;MXN 55,650;2025-05-22;luis.gomez583@correo.com;55 2864 0548;1
+00584;Luis Gómez;Monterrey;sin dato;31,763.54;2022-06-25;luis.gomez584@correo.com;55 1066 3877;SI
+00585;Lucía Torres;Puebla;N/A;$52,978.59;1 may 2021;lucia.torres585@correo.com;(55) 7522-2747;no
+00586;Luis Gómez;Querétaro;42;58,761.35;16/06/2021;luis.gomez586@correo.com;5549794223;SI
+00587;Diego Vega;Querétaro;25;66,803.60;6 ene 2019;diego.vega587@correo.com;5565266654;Sí
+00588;Jorge Núñez;Querétaro;35;MXN 60,894;11-2-2021;jorge.nunez588@correo.com;(55) 1067-4575;SI
+00589;Carlos Ruiz;Ciudad de México;44;10,341.06;09/07/2023;carlos.ruiz589@correo.com;55 9725 0427;Sí
+00590;Lucía Torres;Queretaro;29;MXN 30,309;2024-03-01;lucia.torres590@correo.com;(55) 2515-7761;1
+00591;Lucía Torres;Querétaro;50;$68,680.21;17-5-2021;lucia.torres591@correo.com;(55) 3903-9580;no
+00592;María López;Puebla;51;33817;08/05/2024;maria.lopez592@correo.com;5588276578;No
+00593;Luis Gómez;Ciudad de  México ;65;MXN 26,000;6-10-2021;luis.gomez593@correo.com;(55) 6629-7906;x
+00594;Ana Pérez;Guadalajara;47;$61,641.13;11-12-2024;ana.perez594@correo.com;55 4663 1236;no
+00595;Luis Gómez;Monterrey;48;53061;2020-05-24; LUIS.GOMEZ595@Correo.com;(55) 7775-4746;No
+00596;Lucía Torres;Monterrey;68;MXN 19,020;4-5-2019;lucia.torres596@correo.com;5531679856;x
+00597;Luis Gómez;Monterey;28;78,407.48;28/08/2024; LUIS.GOMEZ597@Correo.com;55 6280 4520;No
+00598;Carlos Ruiz;Ciudad de México;62;MXN 37,058;24-7-2024; CARLOS.RUIZ598@Correo.com;5539862322;No
+00599;Diego Vega;Cd. de México;35;MXN 38,554;15/02/2023;diego.vega599@correo.com;5594539335;x
+00600;Jorge Núñez;Monterrey;48;$50,897.49;13-8-2019;jorge.nunez600@correo.com;55 8038 6329;x

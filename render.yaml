@@ -1,0 +1,15 @@
+# Render → New → Blueprint → seleccionar este repositorio. Plan gratuito.
+services:
+  - type: web
+    name: nexora
+    runtime: docker
+    plan: free
+    healthCheckPath: /api/health
+    envVars:
+      # Límites prudentes para los 512 MB de memoria del plan gratuito.
+      - key: MAX_UPLOAD_MB
+        value: "20"
+      - key: MAX_ROWS
+        value: "150000"
+      - key: DATASET_TTL_HOURS
+        value: "6"
