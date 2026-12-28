@@ -726,3 +726,18 @@ html { -webkit-text-size-adjust: 100%; text-size-adjust: 100%; }
   .results button, .tool-list button { min-height: 48px; }
   .timeline .icon-btn { width: 44px; height: 44px; }
 }
+
+/* aviso para instalar en el teléfono */
+.install { position: fixed; z-index: 30; left: 12px; right: 12px; bottom: calc(12px + env(safe-area-inset-bottom)); max-width: 460px; margin-inline: auto; padding: 20px 18px 16px; border: 1px solid var(--line-strong); border-radius: 26px; background: var(--surface); box-shadow: 0 30px 60px -24px rgba(20, 10, 28, 0.55); }
+.install-close { position: absolute; top: 6px; right: 6px; width: 44px; height: 44px; }
+.install-head { display: flex; align-items: center; gap: 14px; padding-right: 30px; }
+.install-head strong { display: block; font-size: 1.05rem; line-height: 1.25; }
+.install-head p { margin-top: 4px; color: var(--muted); font-size: 0.86rem; line-height: 1.45; }
+.install-icon { display: grid; flex: none; place-items: center; width: 62px; height: 62px; border-radius: 18px; background: #23122f; color: #f6f1fa; --brand-dot: #8fe6dc; }
+.install-actions { display: flex; align-items: center; gap: 18px; margin-top: 16px; }
+.install-actions .btn { flex: 1; min-height: 48px; }
+.install-actions .link { min-height: 44px; }
+.install-steps { list-style: none; margin: 16px 0 0; padding: 0; border-top: 1px solid var(--line); }
+.install-steps li { display: flex; align-items: center; gap: 10px; min-height: 46px; border-bottom: 1px solid var(--line); font-size: 0.92rem; }
+.install-steps svg { flex: none; color: var(--accent); }
+.install-steps li:last-child { border-bottom: 0; }

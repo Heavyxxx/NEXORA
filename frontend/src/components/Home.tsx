@@ -6,7 +6,9 @@ import { Link, useNavigate } from "react-router";
 
 import { type Dataset, get, type Health, post, remove } from "../api";
 import { bytes, int } from "../format";
+import { useInstall } from "../install";
 import { Lockup } from "./Brand";
+import { InstallPrompt } from "./InstallPrompt";
 import { Mosaic } from "./Mosaic";
 import { ThemeToggle } from "./ThemeToggle";
 import { Loading, Modal, useToast } from "./ui";
@@ -23,6 +25,8 @@ export function Home() {
   const [busy, setBusy] = useState("");
   const [pasting, setPasting] = useState(false);
   const [pasted, setPasted] = useState("");
+  const way = useInstall();
+  const [asked, setAsked] = useState(false);
   const health = useQuery({ queryKey: ["health"], queryFn: () => get<Health>("/api/health"), retry: 20, retryDelay: 3000 });
   const recent = useQuery({ queryKey: ["datasets"], queryFn: () => get<Dataset[]>("/api/datasets") });
 
@@ -111,6 +115,11 @@ export function Home() {
                 <button className="link" onClick={() => open("Preparando el ejemplo…", () => post<Dataset>("/api/sample"))}>
                   Probar con un ejemplo
                 </button>
+                {way && (
+                  <button className="link" onClick={() => setAsked(true)}>
+                    Instalar la aplicación
+                  </button>
+                )}
               </motion.div>
               <motion.p variants={RISE} className="formats">
                 Excel · CSV · JSON · Parquet · PDF · SPSS · Stata · SAS
@@ -176,6 +185,8 @@ export function Home() {
           input.current?.click();
         }}
       />
+
+      <InstallPrompt way={way} asked={asked} onClose={() => setAsked(false)} />
 
       <Modal open={pasting} onClose={() => setPasting(false)} title="Pegar datos" subtitle="Copie celdas de Excel o Google Sheets, texto CSV o JSON.">
         <textarea className="paste" autoFocus value={pasted} onChange={(e) => setPasted(e.target.value)} placeholder={"nombre\tedad\nAna\t31"} />
