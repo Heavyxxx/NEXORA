@@ -21,14 +21,20 @@ const router = createBrowserRouter([
   { path: "*", element: <Home /> },
 ]);
 
-createRoot(document.getElementById("root")!).render(
-  <StrictMode>
-    <QueryClientProvider client={queryClient}>
-      <MotionConfig reducedMotion="user">
-        <ToastProvider>
-          <RouterProvider router={router} />
-        </ToastProvider>
-      </MotionConfig>
-    </QueryClientProvider>
-  </StrictMode>,
-);
+const start = () =>
+  createRoot(document.getElementById("root")!).render(
+    <StrictMode>
+      <QueryClientProvider client={queryClient}>
+        <MotionConfig reducedMotion="user">
+          <ToastProvider>
+            <RouterProvider router={router} />
+          </ToastProvider>
+        </MotionConfig>
+      </QueryClientProvider>
+    </StrictMode>,
+  );
+
+// La firma «Yago» (index.html) va primero; la portada entra completa cuando termina.
+const signature = (window as Window & { Yago?: { lista: Promise<void> } }).Yago?.lista;
+if (signature) void signature.then(start);
+else start();
