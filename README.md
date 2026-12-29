@@ -119,7 +119,10 @@ Para que eso no detenga a nadie:
 - al abrir se despierta el servidor por detrás (`frontend/src/server.ts`), y un archivo subido mientras tanto espera su turno;
 - mientras la app está a la vista no se deja dormir, porque los archivos son temporales.
 
-La primera visita desde un dispositivo nuevo sí espera si el servidor estaba dormido.
+La interfaz también se publica en GitHub Pages: **https://heavyxxx.github.io/NEXORA/**. Ahí abre de inmediato desde la
+primera visita y usa el motor de Render. `.github/workflows/pages.yml` la compila sola en la rama `gh-pages` con cada
+cambio (Settings → Pages → *Deploy from a branch* → `gh-pages`, `/ (root)`). No sirve publicar `main` directamente:
+el código necesita compilarse. La API acepta esa dirección en `cors_origins` (`config.py`).
 
 ## Publicarlo gratis en Render
 

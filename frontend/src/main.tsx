@@ -24,7 +24,7 @@ const queryClient = new QueryClient({
 const router = createBrowserRouter([
   { path: "/d/:id", element: <Workspace /> },
   { path: "*", element: <Home /> },
-]);
+], { basename: import.meta.env.BASE_URL });
 
 const start = () =>
   createRoot(document.getElementById("root")!).render(

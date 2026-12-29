@@ -21,8 +21,11 @@ function offlineShell(): Plugin {
       for (const f of [...extra].sort()) hash.update(readFileSync(`public/${f}`));
       const source = readFileSync("src/sw.js", "utf8")
         .replace("__VERSION__", hash.digest("hex").slice(0, 10))
-        .replace("[/* ARCHIVOS */]", JSON.stringify([...files, ...extra].map((f) => `/${f}`)));
+        .replace("[/* ARCHIVOS */]", JSON.stringify([...files, ...extra]));
       this.emitFile({ type: "asset", fileName: "sw.js", source });
+      // GitHub Pages muestra 404.html en las direcciones internas (/d/…): así abre la app y no un error.
+      const page = bundle["index.html"];
+      if (page?.type === "asset") this.emitFile({ type: "asset", fileName: "404.html", source: page.source });
     },
   };
 }
@@ -30,6 +33,8 @@ function offlineShell(): Plugin {
 // En desarrollo, las peticiones a /api se redirigen al backend local (puerto 8000).
 // En producción, el frontend usa VITE_API_BASE_URL (ver .env.example).
 export default defineConfig({
+  // En GitHub Pages la app vive en una carpeta (/NEXORA/); en Render, en la raíz.
+  base: process.env.BASE_PATH || "/",
   plugins: [react(), offlineShell()],
   server: {
     port: 5173,

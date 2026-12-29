@@ -19,7 +19,8 @@ class Settings(BaseSettings):
     max_columns: int = 500
     dataset_ttl_hours: int = 24
     storage_dir: str = str(Path(tempfile.gettempdir()) / "nexora")
-    cors_origins: str = "http://localhost:5173,http://127.0.0.1:5173"
+    # La interfaz publicada en GitHub Pages usa esta misma API.
+    cors_origins: str = "https://heavyxxx.github.io,http://localhost:5173,http://127.0.0.1:5173"
     # Carpeta con la interfaz compilada; si existe, la API también sirve la web.
     web_dir: str = str(Path(__file__).resolve().parents[3] / "frontend" / "dist")
 
