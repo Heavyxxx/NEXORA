@@ -516,6 +516,7 @@ body { background: var(--bg); }
 .stage { display: flex; flex-direction: column; min-height: min(100vh, 900px); min-height: min(100svh, 900px); }
 .home-nav { display: flex; align-items: center; gap: 14px; width: min(1240px, 100%); margin: 0 auto; padding: 26px clamp(20px, 4vw, 40px) 0; }
 .server { color: var(--muted); font-size: 0.82rem; }
+.waking { max-width: 36ch; margin: 0.9rem auto 0; color: var(--muted); font-size: 0.95rem; line-height: 1.5; text-align: center; text-wrap: balance; }
 .gallery { display: grid; flex: 1; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); align-items: center; gap: 24px; width: min(1240px, 100%); margin: 0 auto; padding: 20px clamp(20px, 4vw, 40px) 40px; }
 .center-stage h1 { max-width: 11ch; margin: 0; font-size: clamp(2.7rem, 6vw, 5.2rem); font-weight: 600; line-height: 0.99; letter-spacing: -0.045em; text-wrap: balance; }
 .lead { max-width: 40ch; margin-top: 24px; color: var(--muted); font-size: 1.16rem; }

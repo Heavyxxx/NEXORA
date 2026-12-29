@@ -109,6 +109,18 @@ frontend/                    React + TypeScript
 
 Para añadir una operación basta registrarla en `steps.py`: el formulario aparece solo en la interfaz.
 
+## Abre sin esperar al servidor
+
+El plan gratuito de Render duerme el servidor a los 15 minutos sin visitas y tarda cerca de un minuto en despertarlo.
+Para que eso no detenga a nadie:
+
+- la interfaz se guarda en el dispositivo (`frontend/src/sw.js`) y desde la segunda visita abre de inmediato, incluso con
+  el servidor dormido; los datos nunca se guardan ahí;
+- al abrir se despierta el servidor por detrás (`frontend/src/server.ts`), y un archivo subido mientras tanto espera su turno;
+- mientras la app está a la vista no se deja dormir, porque los archivos son temporales.
+
+La primera visita desde un dispositivo nuevo sí espera si el servidor estaba dormido.
+
 ## Publicarlo gratis en Render
 
 No sirve un **Static Site**: el motor es Python y necesita un servidor. Es un **Web Service** con Docker, descrito en

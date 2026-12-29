@@ -11,6 +11,11 @@ import { createBrowserRouter, RouterProvider } from "react-router";
 import { Home } from "./components/Home";
 import { ToastProvider } from "./components/ui";
 import { Workspace } from "./components/Workspace";
+import { registerShell, wake } from "./server";
+
+// Desde el primer instante: mientras pasa la firma, el servidor ya se está despertando.
+void wake().catch(() => undefined);
+registerShell();
 
 const queryClient = new QueryClient({
   defaultOptions: { queries: { staleTime: 30_000, refetchOnWindowFocus: false, retry: 1 } },

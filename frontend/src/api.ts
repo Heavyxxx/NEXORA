@@ -1,3 +1,5 @@
+import { answered, isAwake, silent, wake } from "./server";
+
 const BASE = ((import.meta.env.VITE_API_BASE_URL as string | undefined) ?? "").replace(/\/$/, "");
 const KEY = "nexora.workspace";
 
@@ -71,12 +73,23 @@ function workspaceId(): string {
 async function request(path: string, init: RequestInit = {}): Promise<Response> {
   const headers = new Headers(init.headers);
   headers.set("X-Workspace-Id", workspaceId());
+  // Nada se envía hasta que el servidor contesta: así un archivo no se pierde por mandarlo mientras despierta.
+  if (!isAwake()) await wake();
   let res: Response;
   try {
     res = await fetch(BASE + path, { ...init, headers });
-  } catch {
-    throw new Error("No hay conexión con el servidor de NEXORA.");
+    // 502 y 503 los pone Render antes de llegar a la API: se puede repetir sin riesgo.
+    if (res.status === 502 || res.status === 503) {
+      silent();
+      await wake();
+      res = await fetch(BASE + path, { ...init, headers });
+    }
+  } catch (e) {
+    silent();
+    if (e instanceof Error && !(e instanceof TypeError)) throw e;
+    throw new Error("No hay conexión con el servidor de NEXORA.", { cause: e });
   }
+  answered();
   if (!res.ok) {
     const body = (await res.json().catch(() => null)) as { detail?: unknown } | null;
     throw new Error(typeof body?.detail === "string" ? body.detail : `El servidor respondió con error ${res.status}.`);

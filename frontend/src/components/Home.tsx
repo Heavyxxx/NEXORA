@@ -7,6 +7,7 @@ import { Link, useNavigate } from "react-router";
 import { type Dataset, get, type Health, post, remove } from "../api";
 import { bytes, int } from "../format";
 import { useInstall } from "../install";
+import { useAwake, wake } from "../server";
 import { Lockup } from "./Brand";
 import { InstallPrompt } from "./InstallPrompt";
 import { Mosaic } from "./Mosaic";
@@ -15,6 +16,20 @@ import { Loading, Modal, useToast } from "./ui";
 import { Why } from "./Why";
 
 const RISE = { hidden: { opacity: 0, y: 16 }, shown: { opacity: 1, y: 0, transition: { duration: 0.7, ease: [0.22, 1, 0.36, 1] as const } } };
+
+// Los límites de la última visita se muestran de inmediato, aunque el servidor siga despertando.
+const LIMITS = "nexora.limits";
+function remember(h: Health): Health {
+  localStorage.setItem(LIMITS, JSON.stringify(h));
+  return h;
+}
+function remembered(): Health | undefined {
+  try {
+    return (JSON.parse(localStorage.getItem(LIMITS) ?? "null") as Health | null) ?? undefined;
+  } catch {
+    return undefined;
+  }
+}
 
 export function Home() {
   const navigate = useNavigate();
@@ -27,13 +42,15 @@ export function Home() {
   const [pasted, setPasted] = useState("");
   const way = useInstall();
   const [asked, setAsked] = useState(false);
-  const health = useQuery({ queryKey: ["health"], queryFn: () => get<Health>("/api/health"), retry: 20, retryDelay: 3000 });
+  const health = useQuery({ queryKey: ["health"], queryFn: () => get<Health>("/api/health").then(remember), retry: 20, retryDelay: 3000, placeholderData: remembered });
+  const awake = useAwake();
   const recent = useQuery({ queryKey: ["datasets"], queryFn: () => get<Dataset[]>("/api/datasets") });
 
   const open = useCallback(
     async (label: string, action: () => Promise<Dataset>) => {
       setBusy(label);
       try {
+        await wake();
         const ds = await action();
         client.removeQueries({ queryKey: ["datasets"] });
         // Un archivo recién subido se limpia solo (únicamente cambios seguros).
@@ -88,14 +105,17 @@ export function Home() {
         <nav className="home-nav">
           <Lockup size={34} animated />
           <div className="spacer" />
-          {!health.data && <span className="server">conectando…</span>}
+          {!awake && <span className="server">preparando…</span>}
           <ThemeToggle />
         </nav>
 
         <div className="gallery">
         <div className="center-stage">
           {busy ? (
-            <Loading label={busy} />
+            <>
+              <Loading label={awake ? busy : "Preparando el motor…"} />
+              {!awake && <p className="waking">Se abrirá solo en cuanto esté listo. Si nadie había entrado en un rato, tarda cerca de un minuto.</p>}
+            </>
           ) : (
             <motion.div initial="hidden" animate="shown" transition={{ staggerChildren: 0.11 }}>
               <motion.h1 variants={RISE}>{over ? "Suéltelo aquí." : "Sus datos, en su lugar."}</motion.h1>
