@@ -12,6 +12,7 @@ import { Home } from "./components/Home";
 import { ToastProvider } from "./components/ui";
 import { Workspace } from "./components/Workspace";
 import { registerShell, wake } from "./server";
+import { followScreen } from "./statusBar";
 
 // Desde el primer instante: mientras pasa la firma, el servidor ya se está despertando.
 void wake().catch(() => undefined);
@@ -26,7 +27,7 @@ const router = createBrowserRouter([
   { path: "*", element: <Home /> },
 ], { basename: import.meta.env.BASE_URL });
 
-const start = () =>
+const start = () => {
   createRoot(document.getElementById("root")!).render(
     <StrictMode>
       <QueryClientProvider client={queryClient}>
@@ -38,6 +39,8 @@ const start = () =>
       </QueryClientProvider>
     </StrictMode>,
   );
+  followScreen();
+};
 
 // La firma «Yago» (index.html) va primero; la portada entra completa cuando termina.
 const signature = (window as Window & { Yago?: { lista: Promise<void> } }).Yago?.lista;
