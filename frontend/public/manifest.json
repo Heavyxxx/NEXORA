@@ -1,6 +1,8 @@
 {
-  "name": "NEXORA · Limpiador de datos",
+  "id": "./nexora-app",
+  "name": "NEXORA",
   "short_name": "NEXORA",
+  "description": "Limpiador de datos",
   "lang": "es",
   "start_url": "./",
   "scope": "./",
@@ -9,22 +11,22 @@
   "theme_color": "#050506",
   "icons": [
     {
-      "src": "icon-192.png?v=4",
+      "src": "nexora-192.png",
       "sizes": "192x192",
       "type": "image/png"
     },
     {
-      "src": "icon-512.png?v=4",
+      "src": "nexora-512.png",
       "sizes": "512x512",
       "type": "image/png"
     },
     {
-      "src": "carga-511.png",
+      "src": "arranque-511.png",
       "sizes": "511x511",
       "type": "image/png"
     },
     {
-      "src": "carga-640.png",
+      "src": "arranque-640.png",
       "sizes": "640x640",
       "type": "image/png"
     }

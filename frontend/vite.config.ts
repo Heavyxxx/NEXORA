@@ -15,7 +15,7 @@ function offlineShell(): Plugin {
       const built = Object.keys(bundle).filter((f) => /\.(js|css|woff2|webp|svg|png)$/.test(f));
       // De las letras solo hacen falta las latinas; las demás se guardan si algún día se usan.
       const files = built.filter((f) => !f.endsWith(".woff2") || /latin-(wght|ext)/.test(f)).filter((f) => !/(cyrillic|greek|vietnamese)/.test(f));
-      const extra = readdirSync("public", { recursive: true, encoding: "utf8" }).map((f) => f.replaceAll("\\", "/")).filter((f) => /\.(webp|svg|png|ico|json)$/.test(f));
+      const extra = readdirSync("public", { recursive: true, encoding: "utf8" }).map((f) => f.replaceAll("\\", "/")).filter((f) => /\.(webp|svg|ico)$/.test(f));
       const hash = createHash("sha1").update(readFileSync("index.html")).update(readFileSync("src/sw.js"));
       for (const f of [...built].sort()) hash.update(f);
       for (const f of [...extra].sort()) hash.update(readFileSync(`public/${f}`));
