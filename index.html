@@ -1,0 +1,130 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" href="/NEXORA/favicon.ico?v=3" sizes="48x48" />
+    <link rel="icon" type="image/svg+xml" href="/NEXORA/favicon.svg?v=3" />
+    <link rel="icon" type="image/png" sizes="192x192" href="/NEXORA/nexora-192.png" />
+    <link rel="icon" type="image/png" sizes="512x512" href="/NEXORA/nexora-512.png" />
+    <link rel="apple-touch-icon" sizes="180x180" href="/NEXORA/apple-touch-icon.png?v=3" />
+    <link rel="manifest" href="/NEXORA/nexora-app.json" />
+    <meta name="apple-mobile-web-app-title" content="NEXORA" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+    <meta name="description" content="NEXORA: limpia tus datos en segundos. CSV, Excel, JSON, Parquet, PDF y más." />
+    <meta name="theme-color" content="#050506" />
+<!-- ▼▼▼ YAGO INICIO ▼▼▼ -->
+<script>
+/* Yago · firma de entrada. Sin librerías ni archivos externos.
+   Yago.lista           promesa que se cumple cuando termina la firma
+   Yago.reproducir()    la muestra otra vez (devuelve otra promesa)
+   Yago.quieta(svg)     dibuja la firma sin movimiento dentro de un <svg>        */
+window.Yago = (() => {
+  const FONDO = '#050506', LUZ = '#F4F1EB', AMBAR = '#F2B33D';
+  const QUIETA = 2050, TOTAL = 3300;   // ms: momento en que se ve completa y momento en que termina
+  const LINEA = 'M174 92C180 96 186 101 190 107C197 105 203 105 210 107C214 101 220 96 226 92C229 103 230 112 229 121C228 134 219 142 218 155C217 178 243 196 243 228C243 246 230 252 210 252C190 252 172 250 154 243';
+  const LETRAS = {"u":1000,"g":[["M430 460H372L209 70L233 68L66 460H4L190 47L72 -220H130Z",434],["M87 138Q87 173 103 195Q119 217 148 228Q176 239 215 239Q257 239 296 228Q334 216 368 192V225Q359 234 338 247Q317 260 284 270Q252 281 207 281Q127 281 80 242Q34 203 34 136Q34 87 56 55Q78 23 114 6Q150 -10 189 -10Q229 -10 268 7Q307 24 333 59Q359 94 359 148L347 192Q347 141 327 106Q307 71 274 53Q242 35 203 35Q171 35 144 46Q118 58 102 81Q87 104 87 138ZM89 376Q102 386 122 397Q141 408 168 416Q195 424 229 424Q262 424 285 415Q308 406 322 391Q335 376 341 358Q347 339 347 319V0H399V326Q399 372 379 404Q359 436 322 453Q285 470 233 470Q172 470 130 452Q89 433 63 415Z",463],["M50 -30Q50 -89 77 -134Q104 -180 152 -205Q201 -230 264 -230Q322 -230 372 -203Q422 -176 453 -122Q484 -69 484 10V460H432V10Q432 -56 408 -98Q383 -141 345 -161Q307 -181 264 -181Q216 -181 180 -161Q143 -141 123 -107Q103 -73 103 -30ZM39 230Q39 156 69 102Q99 48 150 19Q200 -10 261 -10Q321 -10 364 22Q407 53 432 108Q456 162 456 230Q456 299 432 353Q407 407 364 438Q321 470 261 470Q200 470 150 441Q99 412 69 358Q39 305 39 230ZM92 230Q92 290 116 333Q139 376 180 398Q220 421 268 421Q300 421 330 406Q359 392 382 366Q406 340 419 306Q432 272 432 232Q432 176 409 132Q386 89 348 64Q311 39 268 39Q220 39 180 62Q139 84 116 127Q92 170 92 230Z",558],["M39 230Q39 161 70 106Q101 52 154 21Q208 -10 275 -10Q342 -10 396 21Q449 52 480 106Q511 161 511 230Q511 300 480 354Q449 408 396 439Q342 470 275 470Q208 470 154 439Q101 408 70 354Q39 300 39 230ZM92 230Q92 286 116 329Q140 372 182 396Q223 421 275 421Q327 421 368 396Q410 372 434 328Q458 285 458 230Q458 174 434 131Q410 88 368 64Q327 39 275 39Q223 39 182 64Q140 88 116 131Q92 174 92 230Z",550]]};                 // «yago» en trazos: [dibujo, ancho]
+  const NS = 'http://www.w3.org/2000/svg', html = document.documentElement;
+
+  const el = (padre, tipo, a) => { const e = document.createElementNS(NS, tipo); for (const k in a) e.setAttribute(k, a[k]); padre.appendChild(e); return e; };
+  const tramo = (t, inicio, dura) => Math.min(1, Math.max(0, (t - inicio) / dura));
+  const suave = x => x * x * (3 - 2 * x), arco = x => x < .5 ? 4 * x ** 3 : 1 - (-2 * x + 2) ** 3 / 2;
+  let serie = 0;
+
+  // Prepara el dibujo y devuelve una función que lo pinta en cualquier instante t (ms)
+  function dibujo(svg) {
+    svg.textContent = ''; svg.setAttribute('viewBox', '0 0 400 400');
+    const id = 'yago-luz-' + serie++;
+    const g = el(el(svg, 'defs', {}), 'linearGradient', {id, gradientUnits: 'userSpaceOnUse', x1: 158, y1: 0, x2: 236, y2: 0});
+    [[0, 0], [.3, .22], [.7, .8], [1, 1]].forEach(([p, o]) => el(g, 'stop', {offset: p, 'stop-color': LUZ, 'stop-opacity': o}));
+    const linea = el(svg, 'path', {d: LINEA, fill: 'none', stroke: `url(#${id})`, 'stroke-width': .85, 'stroke-linecap': 'round', 'stroke-linejoin': 'round', pathLength: 1, 'stroke-dasharray': '1 2'});
+    const ojos = [-1, 1].map(s => el(el(svg, 'g', {transform: `translate(${200 + s * 11.5} 124) rotate(${s * -9})`}), 'path', {fill: AMBAR}));
+    const k = 30 / LETRAS.u, aire = 13;
+    let x = 200 - (LETRAS.g.reduce((s, l) => s + l[1] * k + aire, -aire)) / 2;
+    const letras = LETRAS.g.map(([d, ancho]) => { const e = el(svg, 'path', {d, fill: LUZ, transform: `translate(${x} 306) scale(${k} ${-k})`}); x += ancho * k + aire; return e; });
+    return t => {
+      const sale = suave(tramo(t, 2620, 380)), traza = arco(tramo(t, 480, 1050));
+      linea.setAttribute('stroke-dashoffset', 1 - traza); linea.setAttribute('opacity', traza > 0 ? 1 - sale : 0);
+      letras.forEach((e, i) => e.setAttribute('opacity', suave(tramo(t, 1300 + i * 90, 480)) * (1 - sale)));
+      // Abre los ojos, parpadea despacio y al final los cierra
+      const o = suave(tramo(t, 120, 380)) * (1 - Math.sin(Math.PI * tramo(t, 2080, 480)) ** 1.4) * (1 - suave(tramo(t, 2780, 320)));
+      ojos.forEach(e => { e.setAttribute('d', `M-4.6 .3C-2.6 ${-3.7 * o} 2.6 ${-3.9 * o} 4.6 0C2.6 ${3.3 * o} -2.6 ${3.5 * o} -4.6 .3Z`); e.setAttribute('opacity', Math.min(1, o * 4)); });
+    };
+  }
+
+  // Ronroneo muy suave y dos notas. Devuelve la función que lo apaga.
+  function sonido() {
+    const Audio = window.AudioContext || window.webkitAudioContext; if (!Audio) return () => {};
+    const c = new Audio(), sal = c.createGain(); sal.connect(c.destination);
+    const toca = () => {
+      const T = c.currentTime + .03, dura = 2.9, n = c.sampleRate * dura | 0, b = c.createBuffer(1, n, c.sampleRate), x = b.getChannelData(0); let y = 0;
+      for (let i = 0; i < n; i++) {
+        const s = i / c.sampleRate; y += .09 * (Math.random() * 2 - 1 - y);
+        x[i] = y * Math.max(0, Math.sin(2 * Math.PI * 25 * s)) ** 2 * (.55 + .45 * Math.sin(2 * Math.PI * s / 1.7 - 1.2)) * Math.min(1, s / .7) * Math.min(1, (dura - s) / .8);
+      }
+      const r = c.createBufferSource(), f = c.createBiquadFilter(), v = c.createGain();
+      r.buffer = b; f.type = 'lowpass'; f.frequency.value = 520; v.gain.value = .9; r.connect(f); f.connect(v); v.connect(sal); r.start(T + .2);
+      [[.5, 293.66, .1], [1.35, 440, .09]].forEach(([t, hz, fuerza]) => [[1, 1], [2, .22], [3, .06]].forEach(([m, q]) => {
+        const o = c.createOscillator(), e = c.createGain(); o.frequency.value = hz * m;
+        e.gain.setValueAtTime(0, T + t); e.gain.linearRampToValueAtTime(fuerza * q, T + t + .03); e.gain.exponentialRampToValueAtTime(.0001, T + t + 1.7 / m);
+        o.connect(e); e.connect(sal); o.start(T + t); o.stop(T + t + 1.8);
+      }));
+    };
+    // Si el navegador no permite sonido todavía, la firma sigue en silencio
+    let viva = true; const pedido = performance.now();
+    Promise.resolve(c.resume()).then(() => { if (viva && c.state === 'running' && performance.now() - pedido < 250) toca(); }).catch(() => {});
+    return () => { if (!viva) return; viva = false; try { sal.gain.setTargetAtTime(0, c.currentTime, .08); } catch (e) {} setTimeout(() => c.close().catch(() => {}), 500); };
+  }
+
+  let actual = null;
+  function reproducir() {
+    if (actual) return actual;
+    return actual = new Promise(listo => {
+      let capa, pausa, calla = () => {}, cuadro = 0, espera = 0, fin = false;
+      const color = document.querySelector('meta[name="theme-color"]'), antes = color && color.content;
+      const termina = () => {
+        if (fin) return; fin = true; cancelAnimationFrame(cuadro); clearTimeout(espera); calla();
+        window.removeEventListener('keydown', tecla, true);
+        if (pausa) pausa.remove(); if (color) color.content = antes;
+        if (capa) { capa.style.pointerEvents = 'none'; capa.style.opacity = 0; setTimeout(() => capa.remove(), 350); }
+        actual = null; listo(); window.dispatchEvent(new Event('yago:fin'));
+      };
+      const tecla = e => { if (['Escape', 'Enter', ' '].includes(e.key)) { e.preventDefault(); e.stopPropagation(); termina(); } };
+      try {
+        pausa = document.createElement('style'); pausa.textContent = 'body,body *,body *::before,body *::after{animation-play-state:paused!important}'; html.appendChild(pausa);
+        capa = document.createElement('div'); capa.setAttribute('role', 'img'); capa.setAttribute('aria-label', 'Yago');
+        capa.style.cssText = `position:fixed;inset:0;z-index:2147483647;background:${FONDO};display:flex;align-items:center;justify-content:center;opacity:1;transition:opacity .3s;cursor:pointer;-webkit-tap-highlight-color:transparent`;
+        const svg = el(capa, 'svg', {}); svg.style.cssText = 'display:block;width:min(100vw,460px,80vh);height:min(100vw,460px,80vh);overflow:visible';
+        html.appendChild(capa); if (color) color.content = FONDO;
+        capa.addEventListener('click', e => { e.stopPropagation(); termina(); }); window.addEventListener('keydown', tecla, true);
+        const pinta = dibujo(svg);
+        try { calla = sonido(); } catch (e) {}
+        if (matchMedia('(prefers-reduced-motion: reduce)').matches) { pinta(QUIETA); espera = setTimeout(termina, 1800); return; }
+        let t0; pinta(0);
+        const paso = n => { if (fin) return; if (t0 === undefined) t0 = n; if (n - t0 >= TOTAL) return termina(); pinta(n - t0); cuadro = requestAnimationFrame(paso); };
+        cuadro = requestAnimationFrame(paso);
+      } catch (e) { termina(); }   // si algo falla, la app abre normal
+    });
+  }
+
+  // Una sola vez por apertura
+  let vista = false; try { vista = sessionStorage.getItem('yago') === '1'; sessionStorage.setItem('yago', '1'); } catch (e) {}
+  return {lista: vista ? Promise.resolve() : reproducir(), reproducir, quieta: svg => dibujo(svg)(QUIETA)};
+})();
+</script>
+<!-- ▲▲▲ YAGO FIN ▲▲▲ -->
+    <script>
+      document.documentElement.dataset.theme =
+        (function () {
+          var saved = localStorage.getItem("nexora.theme");
+          if (saved) return /^(berenjena|uva|noche)$/.test(saved) ? "berenjena" : "lila";
+          return matchMedia("(prefers-color-scheme: dark)").matches ? "berenjena" : "lila";
+        })();
+    </script>
+    <title>NEXORA · Limpiador de datos</title>
+    <script type="module" crossorigin src="/NEXORA/assets/index-kdCz80fO.js"></script>
+    <link rel="stylesheet" crossorigin href="/NEXORA/assets/index-DYYBc9cO.css">
+  </head>
+  <body>
+    <div id="root"></div>
+  </body>
+</html>
